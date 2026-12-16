@@ -1,0 +1,35 @@
+<!doctype html><html lang="en" class="loading"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off"><title>__MSG_newTab__</title>
+<link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="dial.css">
+<body><header><img src="icon.svg" width="30" alt=""><span class="brand grow">Lemonice <b>Pixel</b></span>
+<button id="styles" aria-haspopup="dialog" title="__MSG_keyTheme__"><span id="spectrum"></span><span id="styleName">Rainbow</span> ▾</button><button id="side">__MSG_tabs__</button><button id="options" aria-haspopup="dialog" aria-controls="palettePicker" title="__MSG_palettes__">◆ <span class="paletteName"></span></button><button id="settings" aria-haspopup="dialog">__MSG_settings__</button></header>
+<dialog id="palettePicker" aria-labelledby="paletteTitle">
+<header><h2 class="grow" id="paletteTitle">__MSG_palettes__</h2><button id="closePalette" aria-label="__MSG_close__">&times;</button></header>
+<div id="paletteList"></div>
+<button id="paletteSettings">__MSG_allPrefs__ &#8599;</button>
+</dialog><dialog id="prefs" aria-labelledby="prefTitle"><header><h2 class="grow" id="prefTitle">__MSG_settings__</h2><button id="donePrefs" aria-label="__MSG_close__">×</button></header><label class="localeLabel">__MSG_language__<select id="language"></select></label><div class="gridOptions"><label>__MSG_columns__<select id="columns"></select></label><label>__MSG_alignment__<select id="alignment"><option value="center">__MSG_center__</option><option value="left">__MSG_left__</option><option value="right">__MSG_right__</option></select></label></div><div class="viewPrefs">
+<h2>__MSG_visible__</h2><div class="toggles"><label><input type="checkbox" id="showDate" checked>__MSG_showDate__</label><label><input type="checkbox" id="showClock" checked>__MSG_showClock__</label><label><input type="checkbox" id="showSearch" checked>__MSG_showSearch__</label><label><input type="checkbox" id="showFilter" checked>__MSG_filterBookmarks__</label><label><input type="checkbox" id="showOrder" checked>__MSG_order__</label><label><input type="checkbox" id="showFolder" checked>__MSG_folderPlus__</label><label><input type="checkbox" id="showSite" checked>__MSG_sitePlus__</label><label><input type="checkbox" id="pixelTrail" checked>__MSG_pixelTrail__</label></div>
+<label class="rootLabel">__MSG_homeFolder__<select id="roots"></select></label>
+<label><input type="checkbox" id="includeFolders" checked>__MSG_includeFolders__</label></div><button id="allPrefs">__MSG_allPrefs__ ↗</button></dialog><dialog id="solid" aria-labelledby="solidTitle"><header><h2 class="grow" id="solidTitle">Solid</h2><button id="exitSolid" aria-label="__MSG_close__">×</button></header>
+<h2 class="paletteName"></h2><div id="tones"></div>
+<h2>__MSG_customColor__</h2>
+<div class="picker"><div id="disc" aria-hidden="true"><i></i></div>
+<div class="values"><div id="sampleKey">Lemonice</div>
+<label>HEX<input id="hex" maxlength="7" spellcheck="false" pattern="#[a-fA-F0-9]{6}" required></label>
+<label>__MSG_value__<input type="range" min="0" max="255" id="value"></label></div></div>
+<div class="row"><button id="undoSolid">__MSG_cancel__</button><button class="primary" id="saveSolid">__MSG_applyColor__</button></div></dialog>
+<dialog id="themes" aria-labelledby="styleTitle"><header><h2 class="grow" id="styleTitle">__MSG_keyTheme__</h2><button id="dismiss" aria-label="__MSG_close__">×</button></header><div id="swatches"></div></dialog><main><section class="hero"><div id="date"></div><time id="clock"></time>
+<form id="search" class="row"><label for="query" class="detail">❯</label><input aria-label="__MSG_searchHint__" spellcheck="false" id="query" class="grow" autocomplete="off" placeholder="__MSG_searchHint__"><button title="__MSG_search__" aria-label="__MSG_search__">↵</button></form></section>
+<div class="row tools"><div class="grow" id="path"></div>
+<input id="filter" type="search" placeholder="__MSG_filterBookmarks__" aria-label="__MSG_filterBookmarks__">
+<select id="order" aria-label="__MSG_order__"><option value="manual">__MSG_manual__</option><option value="az">A → Z</option><option value="recent">__MSG_recent__</option></select>
+<button id="folder">__MSG_folderPlus__</button><button id="add" class="primary">__MSG_sitePlus__</button></div>
+<div id="folderTabs"></div><div id="grid"></div><footer class="row"><small id="summary" class="grow"></small><a href="PRIVACY.txt" target="_blank" rel="noopener">Privacy</a></footer></main>
+<dialog id="edit"><form id="editor"><h2 id="heading"></h2>
+<label>__MSG_name__<input id="title" maxlength="160" required></label>
+<label id="link">__MSG_address__<input id="url" type="url" placeholder="https://"></label>
+<label id="parent">__MSG_folder__<select id="dest"></select></label>
+<div class="row"><button id="remove" type="button">__MSG_remove__</button><span class="grow"></span><button type="button" id="cancel">__MSG_cancel__</button><button class="primary">__MSG_save__</button></div>
+<small id="error" role="alert"></small></form></dialog>
+
+<div id="note" role="status"></div>
+<script src="catalogs.js"></script><script src="i18n.js" data-pages="theme.js routes.js ui.js themes.js keycaps.js dial.js solid.js trail.js layout.js grid.js"></script></body></html>

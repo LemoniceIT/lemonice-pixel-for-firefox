@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="48" shape-rendering="crispEdges">
+<style>@keyframes blink{0%,100%{opacity:.08}50%{opacity:.55}}g{opacity:.23;animation:blink 6s steps(6) infinite}g:nth-of-type(2){animation-delay:-2s}g:nth-of-type(3){animation-delay:-4s}@media(prefers-reduced-motion:reduce){g{animation:none}}</style>
+<g fill="#7aa2f7"><path d="M8 4h4v4H8zM76 28h3v3h-3zM148 8h5v5h-5zM260 34h4v4h-4zM344 12h3v3h-3zM432 5h4v4h-4z"/></g>
+<g fill="#72ceb5"><path d="M16 8h3v3h-3zM120 32h4v4h-4zM202 5h4v4h-4zM312 26h5v5h-5zM411 22h3v3h-3z"/></g>
+<g fill="#bc8ddd"><path d="M44 21h3v3h-3zM154 4h3v3h-3zM226 24h4v4h-4zM320 32h3v3h-3zM376 4h4v4h-4z"/></g></svg>

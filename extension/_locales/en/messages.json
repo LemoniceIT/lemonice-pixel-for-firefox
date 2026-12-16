@@ -1,0 +1,419 @@
+{
+  "description": {
+    "message": "A local New Tab speed dial with eleven keycap themes, Firefox color palettes, a tab manager and a command launcher."
+  },
+  "newTab": {
+    "message": "New Tab"
+  },
+  "tabs": {
+    "message": "Tabs"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "tabCount": {
+    "message": " tabs"
+  },
+  "tabsLower": {
+    "message": "tabs"
+  },
+  "sidebarTitle": {
+    "message": "Pixel · Tabs"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "keyTheme": {
+    "message": "Keycap theme"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "settingsAction": {
+    "message": "Palettes and shortcuts"
+  },
+  "searchHint": {
+    "message": "Search the web or enter an address"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "folders": {
+    "message": "Folders"
+  },
+  "filterBookmarks": {
+    "message": "Filter bookmarks"
+  },
+  "columns": {
+    "message": "Columns"
+  },
+  "defaults": {
+    "message": "Default"
+  },
+  "order": {
+    "message": "Sort"
+  },
+  "manual": {
+    "message": "Manual"
+  },
+  "recent": {
+    "message": "Newest"
+  },
+  "folderPlus": {
+    "message": "＋ Folder"
+  },
+  "sitePlus": {
+    "message": "＋ Site"
+  },
+  "homeFolder": {
+    "message": "Home folder"
+  },
+  "name": {
+    "message": "Name"
+  },
+  "address": {
+    "message": "Address"
+  },
+  "folder": {
+    "message": "Folder"
+  },
+  "remove": {
+    "message": "Delete"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "useFolder": {
+    "message": "Use folder"
+  },
+  "unlimited": {
+    "message": "Auto"
+  },
+  "searchBlocked": {
+    "message": "Invalid or sensitive address. No search was sent."
+  },
+  "subfolders": {
+    "message": "Subfolders of "
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "editFolder": {
+    "message": "Edit folder"
+  },
+  "empty": {
+    "message": "No results"
+  },
+  "emptyFolder": {
+    "message": "Use ＋ Site or choose a bookmark folder."
+  },
+  "items": {
+    "message": " items"
+  },
+  "dragHint": {
+    "message": " · Drag to reorder"
+  },
+  "edit": {
+    "message": "Edit "
+  },
+  "add": {
+    "message": "Add "
+  },
+  "folderLower": {
+    "message": "folder"
+  },
+  "siteLower": {
+    "message": "site"
+  },
+  "emptyOnly": {
+    "message": "Only empty folders can be deleted."
+  },
+  "deleteStart": {
+    "message": "Delete “"
+  },
+  "deleteEnd": {
+    "message": "” from Firefox bookmarks too?"
+  },
+  "enterName": {
+    "message": "Enter a name."
+  },
+  "enterUrl": {
+    "message": "Enter a valid HTTP or HTTPS address."
+  },
+  "error": {
+    "message": "Action failed"
+  },
+  "tabFilter": {
+    "message": "Filter tabs"
+  },
+  "tabFilterHint": {
+    "message": "Filter tabs…"
+  },
+  "pin": {
+    "message": "Pin"
+  },
+  "unpin": {
+    "message": "Unpin"
+  },
+  "unmute": {
+    "message": "Unmute"
+  },
+  "mute": {
+    "message": "Mute"
+  },
+  "closeTab": {
+    "message": "Close tab"
+  },
+  "commandHint": {
+    "message": "Commands, palettes and tabs…"
+  },
+  "commandKeys": {
+    "message": "↑ ↓ Move　 ↵ Run　 Esc Close"
+  },
+  "openDial": {
+    "message": "Open Speed Dial"
+  },
+  "manage": {
+    "message": "Manage tabs"
+  },
+  "savePage": {
+    "message": "Save page to Speed Dial"
+  },
+  "saveShort": {
+    "message": "Save page"
+  },
+  "saveDial": {
+    "message": "Save to Speed Dial"
+  },
+  "addLink": {
+    "message": "Add link to Speed Dial"
+  },
+  "next": {
+    "message": "Next palette"
+  },
+  "contextSearch": {
+    "message": "Search for “%s”"
+  },
+  "notSent": {
+    "message": "Selection not sent"
+  },
+  "openSite": {
+    "message": "Open an HTTP or HTTPS site first"
+  },
+  "exists": {
+    "message": "Already saved"
+  },
+  "saved": {
+    "message": "Saved to Speed Dial"
+  },
+  "manager": {
+    "message": "Tab manager"
+  },
+  "unassigned": {
+    "message": "Unassigned"
+  },
+  "duplicate": {
+    "message": "Shortcut already assigned"
+  },
+  "updated": {
+    "message": "Shortcut updated"
+  },
+  "saveShortcut": {
+    "message": "Save shortcut"
+  },
+  "resetShortcut": {
+    "message": "Reset shortcut"
+  },
+  "sample": {
+    "message": "⌕　Search or enter an address"
+  },
+  "animated": {
+    "message": "Animated pixels"
+  },
+  "createPalette": {
+    "message": "＋ Create from current palette"
+  },
+  "newPalette": {
+    "message": "NEW PALETTE"
+  },
+  "paletteName": {
+    "message": "Palette name"
+  },
+  "saveApply": {
+    "message": "Save and apply"
+  },
+  "shortcuts": {
+    "message": "Shortcuts"
+  },
+  "helpKeys": {
+    "message": "Try a combination like Alt+Shift+K. Firefox or system shortcuts may take precedence."
+  },
+  "mit": {
+    "message": "MIT License"
+  },
+  "privacy": {
+    "message": "Privacy Policy"
+  },
+  "delPrefix": {
+    "message": "Delete "
+  },
+  "confirmDel": {
+    "message": "Delete?"
+  },
+  "active": {
+    "message": "Selected · "
+  },
+  "saveError": {
+    "message": "Could not save. Try again."
+  },
+  "colorHint": {
+    "message": "Choose colors or enter HEX values."
+  },
+  "frame": {
+    "message": "Frame"
+  },
+  "bar": {
+    "message": "Toolbar"
+  },
+  "text": {
+    "message": "Text"
+  },
+  "accent": {
+    "message": "Accent"
+  },
+  "details": {
+    "message": "Details"
+  },
+  "textError": {
+    "message": "Increase text contrast against the backgrounds (4.5∶1)."
+  },
+  "accentError": {
+    "message": "Increase accent contrast on the toolbar and frame (3∶1)."
+  },
+  "detailError": {
+    "message": "Increase detail contrast on the toolbar (3∶1)."
+  },
+  "preview": {
+    "message": "Preview · Save to apply to Firefox."
+  },
+  "nameError": {
+    "message": "Choose a unique palette name."
+  },
+  "backup": {
+    "message": "Settings backup"
+  },
+  "export": {
+    "message": "Export JSON"
+  },
+  "import": {
+    "message": "Import JSON"
+  },
+  "invalid": {
+    "message": "Invalid or incompatible file. No changes were made."
+  },
+  "replace": {
+    "message": "Replace settings and custom palettes with those in the file? Your bookmarks will stay unchanged."
+  },
+  "restored": {
+    "message": "Settings imported."
+  },
+  "rollback": {
+    "message": "Import canceled. Check your Firefox shortcuts."
+  },
+  "welcome": {
+    "message": "Welcome to Lemonice Pixel"
+  },
+  "guide": {
+    "message": "Quick start"
+  },
+  "intro": {
+    "message": "Open a new tab and turn your bookmarks into a colorful keyboard."
+  },
+  "getStarted": {
+    "message": "Open New Tab"
+  },
+  "customize": {
+    "message": "Customize"
+  },
+  "first": {
+    "message": "Choose a home folder or add a site. Edits also update your Firefox bookmarks."
+  },
+  "second": {
+    "message": "Choose one of eleven themes, including Solid. Adjust columns and alignment in Settings."
+  },
+  "third": {
+    "message": "Filter and arrange tabs in the sidebar or switch tabs with the launcher."
+  },
+  "local": {
+    "message": "Colors and settings stay in your profile. Searches use the default Firefox search engine."
+  },
+  "backupHint": {
+    "message": "Saves appearance, layout, visibility, sorting, folder reference and shortcuts. Bookmarks stay in Firefox."
+  },
+  "alignment": {
+    "message": "Text alignment"
+  },
+  "center": {
+    "message": "Center"
+  },
+  "left": {
+    "message": "Left"
+  },
+  "right": {
+    "message": "Right"
+  },
+  "allPrefs": {
+    "message": "All settings"
+  },
+  "customColor": {
+    "message": "Custom color"
+  },
+  "value": {
+    "message": "Brightness"
+  },
+  "applyColor": {
+    "message": "Apply"
+  },
+  "showDate": {
+    "message": "Date"
+  },
+  "showClock": {
+    "message": "Time"
+  },
+  "showSearch": {
+    "message": "Search bar"
+  },
+  "includeFolders": {
+    "message": "Include subfolders"
+  },
+  "defaultFolder": {
+    "message": "Speed Dial (automatic)"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "visible": {
+    "message": "Show on page"
+  },
+  "palettes": {
+    "message": "Palettes"
+  },
+  "palette": {
+    "message": "Palette"
+  },
+  "sidebar": {
+    "message": "Sidebar"
+  },
+  "launcher": {
+    "message": "Launcher"
+  },
+  "nativeName": {
+    "message": "English"
+  },
+  "pixelTrail": {
+    "message": "Pixel trail"
+  }
+}

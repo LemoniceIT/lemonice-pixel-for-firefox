@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>Lemonice Pixel</title>
+  <path fill="#101629" d="M3 0H13V1H15V3H16V13H15V15H13V16H3V15H1V13H0V3H1V1H3Z"/>
+  <path fill="#54e6b0" d="M10 4V3H11V2H14V4H13V5H11V4Z"/>
+  <path fill="#ffdf39" d="M2 14V11H1V8H2V6H3V5H5V4H9V5H10V6H12V8H13V11H12V12H11V13H9V14H5V15H2Z"/>
+  <path fill="#ffef56" d="M2 14V11H1V8H2V6H3V5H5V4H9V5H10V6H11V10H10V11H9V12H7V13H4V14Z"/>
+  <path fill="#fffde1" d="M3 9V7H4V6H6V7H5V8H4V9Z"/>
+</svg>

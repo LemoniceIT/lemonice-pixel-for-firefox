@@ -1,0 +1,90 @@
+{
+  "manifest_version": 3,
+  "name": "Lemonice Pixel",
+  "version": "2.3.0",
+  "description": "__MSG_description__",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pixel@lemonice.altervista.org",
+      "strict_min_version": "162.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "permissions": [
+    "theme",
+    "storage",
+    "bookmarks",
+    "tabs",
+    "menus",
+    "search"
+  ],
+  "icons": {
+    "16": "icon.svg",
+    "32": "icon.svg",
+    "48": "icon.svg",
+    "64": "icon.svg",
+    "96": "icon.svg",
+    "128": "icon.svg"
+  },
+  "action": {
+    "default_title": "Lemonice Pixel",
+    "default_popup": "launcher.html",
+    "default_icon": "icon.svg"
+  },
+  "options_ui": {
+    "page": "panel.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "scripts": [
+      "catalogs.js",
+      "i18n.js",
+      "routes.js",
+      "theme.js",
+      "background.js"
+    ]
+  },
+  "chrome_url_overrides": {
+    "newtab": "dial.html"
+  },
+  "sidebar_action": {
+    "default_title": "__MSG_sidebarTitle__",
+    "default_panel": "sidebar.html",
+    "default_icon": "icon.svg",
+    "open_at_install": false
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+K"
+      },
+      "description": "__MSG_launcher__"
+    },
+    "_execute_sidebar_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "__MSG_manager__"
+    },
+    "add-dial": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "__MSG_savePage__"
+    },
+    "next-theme": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "__MSG_next__"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; connect-src 'none'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"
+  },
+  "default_locale": "en"
+}

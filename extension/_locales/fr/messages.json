@@ -1,0 +1,419 @@
+{
+  "description": {
+    "message": "Nouvel onglet avec accès rapide local, onze thèmes de touches, palettes Firefox, gestionnaire d’onglets et lanceur de commandes."
+  },
+  "newTab": {
+    "message": "Nouvel onglet"
+  },
+  "tabs": {
+    "message": "Onglets"
+  },
+  "tab": {
+    "message": "Onglet"
+  },
+  "tabCount": {
+    "message": " onglets"
+  },
+  "tabsLower": {
+    "message": "onglets"
+  },
+  "sidebarTitle": {
+    "message": "Pixel · Onglets"
+  },
+  "settings": {
+    "message": "Paramètres"
+  },
+  "keyTheme": {
+    "message": "Thème des touches"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "settingsAction": {
+    "message": "Palettes et raccourcis"
+  },
+  "searchHint": {
+    "message": "Rechercher sur le Web ou saisir une adresse"
+  },
+  "search": {
+    "message": "Rechercher"
+  },
+  "folders": {
+    "message": "Dossiers"
+  },
+  "filterBookmarks": {
+    "message": "Filtrer les marque-pages"
+  },
+  "columns": {
+    "message": "Colonnes"
+  },
+  "defaults": {
+    "message": "Par défaut"
+  },
+  "order": {
+    "message": "Tri"
+  },
+  "manual": {
+    "message": "Manuel"
+  },
+  "recent": {
+    "message": "Plus récents"
+  },
+  "folderPlus": {
+    "message": "＋ Dossier"
+  },
+  "sitePlus": {
+    "message": "＋ Site"
+  },
+  "homeFolder": {
+    "message": "Dossier de départ"
+  },
+  "name": {
+    "message": "Nom"
+  },
+  "address": {
+    "message": "Adresse"
+  },
+  "folder": {
+    "message": "Dossier"
+  },
+  "remove": {
+    "message": "Supprimer"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "useFolder": {
+    "message": "Utiliser ce dossier"
+  },
+  "unlimited": {
+    "message": "Auto"
+  },
+  "searchBlocked": {
+    "message": "Adresse non valide ou sensible. Aucune recherche envoyée."
+  },
+  "subfolders": {
+    "message": "Sous-dossiers de "
+  },
+  "bookmarks": {
+    "message": "Marque-pages"
+  },
+  "editFolder": {
+    "message": "Modifier le dossier"
+  },
+  "empty": {
+    "message": "Aucun résultat"
+  },
+  "emptyFolder": {
+    "message": "Ajoutez un site ou choisissez un dossier de marque-pages."
+  },
+  "items": {
+    "message": " éléments"
+  },
+  "dragHint": {
+    "message": " · Faites glisser pour réorganiser"
+  },
+  "edit": {
+    "message": "Modifier "
+  },
+  "add": {
+    "message": "Ajouter "
+  },
+  "folderLower": {
+    "message": "un dossier"
+  },
+  "siteLower": {
+    "message": "un site"
+  },
+  "emptyOnly": {
+    "message": "Seuls les dossiers vides peuvent être supprimés."
+  },
+  "deleteStart": {
+    "message": "Supprimer « "
+  },
+  "deleteEnd": {
+    "message": " » également des marque-pages de Firefox ?"
+  },
+  "enterName": {
+    "message": "Saisissez un nom."
+  },
+  "enterUrl": {
+    "message": "Saisissez une adresse HTTP ou HTTPS valide."
+  },
+  "error": {
+    "message": "Échec de l’action"
+  },
+  "tabFilter": {
+    "message": "Filtrer les onglets"
+  },
+  "tabFilterHint": {
+    "message": "Filtrer les onglets…"
+  },
+  "pin": {
+    "message": "Épingler"
+  },
+  "unpin": {
+    "message": "Désépingler"
+  },
+  "unmute": {
+    "message": "Réactiver le son"
+  },
+  "mute": {
+    "message": "Couper le son"
+  },
+  "closeTab": {
+    "message": "Fermer l’onglet"
+  },
+  "commandHint": {
+    "message": "Commandes, palettes et onglets…"
+  },
+  "commandKeys": {
+    "message": "↑ ↓ Sélection　 ↵ Exécuter　 Échap Fermer"
+  },
+  "openDial": {
+    "message": "Ouvrir Speed Dial"
+  },
+  "manage": {
+    "message": "Gérer les onglets"
+  },
+  "savePage": {
+    "message": "Enregistrer la page dans Speed Dial"
+  },
+  "saveShort": {
+    "message": "Enregistrer la page"
+  },
+  "saveDial": {
+    "message": "Enregistrer dans Speed Dial"
+  },
+  "addLink": {
+    "message": "Ajouter le lien à Speed Dial"
+  },
+  "next": {
+    "message": "Palette suivante"
+  },
+  "contextSearch": {
+    "message": "Rechercher « %s »"
+  },
+  "notSent": {
+    "message": "Sélection non envoyée"
+  },
+  "openSite": {
+    "message": "Ouvrez d’abord un site HTTP ou HTTPS"
+  },
+  "exists": {
+    "message": "Déjà enregistré"
+  },
+  "saved": {
+    "message": "Enregistré dans Speed Dial"
+  },
+  "manager": {
+    "message": "Gestionnaire d’onglets"
+  },
+  "unassigned": {
+    "message": "Non attribué"
+  },
+  "duplicate": {
+    "message": "Raccourci déjà attribué"
+  },
+  "updated": {
+    "message": "Raccourci mis à jour"
+  },
+  "saveShortcut": {
+    "message": "Enregistrer le raccourci"
+  },
+  "resetShortcut": {
+    "message": "Réinitialiser le raccourci"
+  },
+  "sample": {
+    "message": "⌕　Rechercher ou saisir une adresse"
+  },
+  "animated": {
+    "message": "Pixels animés"
+  },
+  "createPalette": {
+    "message": "＋ Créer à partir de la palette actuelle"
+  },
+  "newPalette": {
+    "message": "NOUVELLE PALETTE"
+  },
+  "paletteName": {
+    "message": "Nom de la palette"
+  },
+  "saveApply": {
+    "message": "Enregistrer et appliquer"
+  },
+  "shortcuts": {
+    "message": "Raccourcis"
+  },
+  "helpKeys": {
+    "message": "Essayez Alt+Maj+K. Les raccourcis de Firefox ou du système peuvent être prioritaires."
+  },
+  "mit": {
+    "message": "Licence MIT"
+  },
+  "privacy": {
+    "message": "Politique de confidentialité"
+  },
+  "delPrefix": {
+    "message": "Supprimer "
+  },
+  "confirmDel": {
+    "message": "Supprimer ?"
+  },
+  "active": {
+    "message": "Sélection · "
+  },
+  "saveError": {
+    "message": "Impossible d’enregistrer. Réessayez."
+  },
+  "colorHint": {
+    "message": "Choisissez des couleurs ou saisissez des valeurs HEX."
+  },
+  "frame": {
+    "message": "Cadre"
+  },
+  "bar": {
+    "message": "Barre d’outils"
+  },
+  "text": {
+    "message": "Texte"
+  },
+  "accent": {
+    "message": "Accent"
+  },
+  "details": {
+    "message": "Détails"
+  },
+  "textError": {
+    "message": "Augmentez le contraste du texte sur les fonds (4,5∶1)."
+  },
+  "accentError": {
+    "message": "Augmentez le contraste de l’accent sur la barre et le cadre (3∶1)."
+  },
+  "detailError": {
+    "message": "Augmentez le contraste des détails sur la barre (3∶1)."
+  },
+  "preview": {
+    "message": "Aperçu · Enregistrez pour appliquer à Firefox."
+  },
+  "nameError": {
+    "message": "Choisissez un nom de palette unique."
+  },
+  "backup": {
+    "message": "Sauvegarde des paramètres"
+  },
+  "export": {
+    "message": "Exporter en JSON"
+  },
+  "import": {
+    "message": "Importer un JSON"
+  },
+  "invalid": {
+    "message": "Fichier non valide ou incompatible. Aucun changement effectué."
+  },
+  "replace": {
+    "message": "Remplacer les paramètres et palettes personnalisées par ceux du fichier ? Les marque-pages resteront inchangés."
+  },
+  "restored": {
+    "message": "Paramètres importés."
+  },
+  "rollback": {
+    "message": "Importation annulée. Vérifiez les raccourcis Firefox."
+  },
+  "welcome": {
+    "message": "Bienvenue dans Lemonice Pixel"
+  },
+  "guide": {
+    "message": "Guide rapide"
+  },
+  "intro": {
+    "message": "Ouvrez un nouvel onglet et transformez vos marque-pages en clavier coloré."
+  },
+  "getStarted": {
+    "message": "Ouvrir un nouvel onglet"
+  },
+  "customize": {
+    "message": "Personnaliser"
+  },
+  "first": {
+    "message": "Choisissez un dossier de départ ou ajoutez un site. Les modifications s’appliquent aussi aux marque-pages de Firefox."
+  },
+  "second": {
+    "message": "Choisissez parmi onze thèmes, dont Solid. Réglez les colonnes et l’alignement dans les paramètres."
+  },
+  "third": {
+    "message": "Filtrez et organisez les onglets dans la barre latérale ou changez d’onglet avec le lanceur."
+  },
+  "local": {
+    "message": "Les couleurs et paramètres restent dans votre profil. Les recherches utilisent le moteur par défaut de Firefox."
+  },
+  "backupHint": {
+    "message": "Sauvegarde l’apparence, la disposition, la visibilité, le tri, la référence du dossier et les raccourcis. Les marque-pages restent dans Firefox."
+  },
+  "alignment": {
+    "message": "Alignement du texte"
+  },
+  "center": {
+    "message": "Centré"
+  },
+  "left": {
+    "message": "À gauche"
+  },
+  "right": {
+    "message": "À droite"
+  },
+  "allPrefs": {
+    "message": "Tous les paramètres"
+  },
+  "customColor": {
+    "message": "Couleur personnalisée"
+  },
+  "value": {
+    "message": "Luminosité"
+  },
+  "applyColor": {
+    "message": "Appliquer"
+  },
+  "showDate": {
+    "message": "Date"
+  },
+  "showClock": {
+    "message": "Heure"
+  },
+  "showSearch": {
+    "message": "Barre de recherche"
+  },
+  "includeFolders": {
+    "message": "Inclure les sous-dossiers"
+  },
+  "defaultFolder": {
+    "message": "Speed Dial (automatique)"
+  },
+  "language": {
+    "message": "Langue"
+  },
+  "visible": {
+    "message": "Afficher sur la page"
+  },
+  "palettes": {
+    "message": "Palettes"
+  },
+  "palette": {
+    "message": "Palette"
+  },
+  "sidebar": {
+    "message": "Barre latérale"
+  },
+  "launcher": {
+    "message": "Lanceur"
+  },
+  "nativeName": {
+    "message": "Français"
+  },
+  "pixelTrail": {
+    "message": "Traînée de pixels"
+  }
+}

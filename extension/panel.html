@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" class="loading"><meta charset="utf-8"><title>Lemonice Pixel</title>
+<link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="panel.css">
+<main>
+<header><img src="icon.svg" width="32" height="32" alt=""><h1>Lemonice <b>Pixel</b></h1></header>
+<div id="sample" aria-hidden="true"><div><strong>▣ &nbsp; Firefox　 ×</strong>　＋</div><section>←　→　↻ <i>__MSG_sample__</i> ☰</section></div>
+<div id="home"><h2 class="speedTitle">Speed Dial</h2><label class="localeLabel">__MSG_language__<select id="language"></select></label><div class="gridOptions"><label>__MSG_columns__<select id="columns"></select></label><label>__MSG_alignment__<select id="alignment"><option value="center">__MSG_center__</option><option value="left">__MSG_left__</option><option value="right">__MSG_right__</option></select></label></div><div class="viewPrefs">
+<h2>__MSG_visible__</h2><div class="toggles"><label><input type="checkbox" id="showDate" checked>__MSG_showDate__</label><label><input type="checkbox" id="showClock" checked>__MSG_showClock__</label><label><input type="checkbox" id="showSearch" checked>__MSG_showSearch__</label><label><input type="checkbox" id="showFilter" checked>__MSG_filterBookmarks__</label><label><input type="checkbox" id="showOrder" checked>__MSG_order__</label><label><input type="checkbox" id="showFolder" checked>__MSG_folderPlus__</label><label><input type="checkbox" id="showSite" checked>__MSG_sitePlus__</label><label><input type="checkbox" id="pixelTrail" checked>__MSG_pixelTrail__</label></div>
+<label class="rootLabel">__MSG_homeFolder__<select id="roots"></select></label>
+<label><input type="checkbox" id="includeFolders" checked>__MSG_includeFolders__</label></div>
+<div class="row"><h2>__MSG_palettes__</h2><label><input id="pixels" type="checkbox"> __MSG_animated__</label></div>
+<div id="choices"></div>
+<button class="primary" id="new">__MSG_createPalette__</button>
+</div>
+<form hidden>
+<div class="row"><h2>__MSG_newPalette__</h2><button type="button" id="cancel">__MSG_cancel__</button></div>
+<input id="name" maxlength="30" placeholder="__MSG_paletteName__" aria-label="__MSG_paletteName__" required>
+<div id="fields"></div>
+<button class="primary">__MSG_saveApply__</button>
+</form>
+<footer role="status"></footer>
+<h2>__MSG_backup__</h2><small>__MSG_backupHint__</small><div class="row backup"><button id="export" type="button">__MSG_export__</button><button id="import" type="button">__MSG_import__</button><input id="upload" type="file" accept=".json,application/json" hidden></div><h2>__MSG_shortcuts__</h2><div id="keys"></div><small>__MSG_helpKeys__</small><div id="note" role="status"></div><p><a href="welcome.html" target="_blank" rel="noopener">__MSG_guide__</a> · <a href="PRIVACY.txt" target="_blank" rel="noopener">__MSG_privacy__</a> · <a href="LICENSE.txt" target="_blank" rel="noopener">__MSG_mit__</a></p></main>
+<script src="catalogs.js"></script><script src="i18n.js" data-pages="theme.js routes.js ui.js panel.js keys.js themes.js layout.js backup.js"></script></html>

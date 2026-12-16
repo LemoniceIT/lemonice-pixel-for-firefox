@@ -1,0 +1,419 @@
+{
+  "description": {
+    "message": "Lokale Schnellwahl für neue Tabs mit elf Tastendesigns, Firefox-Farbpaletten, Tab-Verwaltung und Befehlsmenü."
+  },
+  "newTab": {
+    "message": "Neuer Tab"
+  },
+  "tabs": {
+    "message": "Tabs"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "tabCount": {
+    "message": " Tabs"
+  },
+  "tabsLower": {
+    "message": "tabs"
+  },
+  "sidebarTitle": {
+    "message": "Pixel · Tabs"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "keyTheme": {
+    "message": "Tastendesign"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "settingsAction": {
+    "message": "Paletten und Tastenkürzel"
+  },
+  "searchHint": {
+    "message": "Im Web suchen oder Adresse eingeben"
+  },
+  "search": {
+    "message": "Suchen"
+  },
+  "folders": {
+    "message": "Ordner"
+  },
+  "filterBookmarks": {
+    "message": "Lesezeichen filtern"
+  },
+  "columns": {
+    "message": "Spalten"
+  },
+  "defaults": {
+    "message": "Standard"
+  },
+  "order": {
+    "message": "Sortierung"
+  },
+  "manual": {
+    "message": "Manuell"
+  },
+  "recent": {
+    "message": "Neueste"
+  },
+  "folderPlus": {
+    "message": "＋ Ordner"
+  },
+  "sitePlus": {
+    "message": "＋ Website"
+  },
+  "homeFolder": {
+    "message": "Startordner"
+  },
+  "name": {
+    "message": "Name"
+  },
+  "address": {
+    "message": "Adresse"
+  },
+  "folder": {
+    "message": "Ordner"
+  },
+  "remove": {
+    "message": "Löschen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "useFolder": {
+    "message": "Ordner verwenden"
+  },
+  "unlimited": {
+    "message": "Auto"
+  },
+  "searchBlocked": {
+    "message": "Ungültige oder vertrauliche Adresse. Keine Suche gesendet."
+  },
+  "subfolders": {
+    "message": "Unterordner von "
+  },
+  "bookmarks": {
+    "message": "Lesezeichen"
+  },
+  "editFolder": {
+    "message": "Ordner bearbeiten"
+  },
+  "empty": {
+    "message": "Keine Ergebnisse"
+  },
+  "emptyFolder": {
+    "message": "Website hinzufügen oder Lesezeichenordner auswählen."
+  },
+  "items": {
+    "message": " Einträge"
+  },
+  "dragHint": {
+    "message": " · Zum Sortieren ziehen"
+  },
+  "edit": {
+    "message": "Bearbeiten · "
+  },
+  "add": {
+    "message": "Hinzufügen · "
+  },
+  "folderLower": {
+    "message": "Ordner"
+  },
+  "siteLower": {
+    "message": "Website"
+  },
+  "emptyOnly": {
+    "message": "Nur leere Ordner können gelöscht werden."
+  },
+  "deleteStart": {
+    "message": "„"
+  },
+  "deleteEnd": {
+    "message": "“ auch aus den Firefox-Lesezeichen löschen?"
+  },
+  "enterName": {
+    "message": "Namen eingeben."
+  },
+  "enterUrl": {
+    "message": "Gültige HTTP- oder HTTPS-Adresse eingeben."
+  },
+  "error": {
+    "message": "Aktion fehlgeschlagen"
+  },
+  "tabFilter": {
+    "message": "Tabs filtern"
+  },
+  "tabFilterHint": {
+    "message": "Tabs filtern…"
+  },
+  "pin": {
+    "message": "Anheften"
+  },
+  "unpin": {
+    "message": "Ablösen"
+  },
+  "unmute": {
+    "message": "Ton einschalten"
+  },
+  "mute": {
+    "message": "Stummschalten"
+  },
+  "closeTab": {
+    "message": "Tab schließen"
+  },
+  "commandHint": {
+    "message": "Befehle, Paletten und Tabs…"
+  },
+  "commandKeys": {
+    "message": "↑ ↓ Auswahl　 ↵ Ausführen　 Esc Schließen"
+  },
+  "openDial": {
+    "message": "Speed Dial öffnen"
+  },
+  "manage": {
+    "message": "Tabs verwalten"
+  },
+  "savePage": {
+    "message": "Seite in Speed Dial speichern"
+  },
+  "saveShort": {
+    "message": "Seite speichern"
+  },
+  "saveDial": {
+    "message": "In Speed Dial speichern"
+  },
+  "addLink": {
+    "message": "Link zu Speed Dial hinzufügen"
+  },
+  "next": {
+    "message": "Nächste Palette"
+  },
+  "contextSearch": {
+    "message": "Nach „%s“ suchen"
+  },
+  "notSent": {
+    "message": "Auswahl nicht gesendet"
+  },
+  "openSite": {
+    "message": "Zuerst eine HTTP- oder HTTPS-Seite öffnen"
+  },
+  "exists": {
+    "message": "Bereits gespeichert"
+  },
+  "saved": {
+    "message": "In Speed Dial gespeichert"
+  },
+  "manager": {
+    "message": "Tab-Verwaltung"
+  },
+  "unassigned": {
+    "message": "Nicht zugewiesen"
+  },
+  "duplicate": {
+    "message": "Tastenkürzel bereits vergeben"
+  },
+  "updated": {
+    "message": "Tastenkürzel aktualisiert"
+  },
+  "saveShortcut": {
+    "message": "Tastenkürzel speichern"
+  },
+  "resetShortcut": {
+    "message": "Tastenkürzel zurücksetzen"
+  },
+  "sample": {
+    "message": "⌕　Suchen oder Adresse eingeben"
+  },
+  "animated": {
+    "message": "Animierte Pixel"
+  },
+  "createPalette": {
+    "message": "＋ Aus aktueller Palette erstellen"
+  },
+  "newPalette": {
+    "message": "NEUE PALETTE"
+  },
+  "paletteName": {
+    "message": "Palettenname"
+  },
+  "saveApply": {
+    "message": "Speichern und anwenden"
+  },
+  "shortcuts": {
+    "message": "Tastenkürzel"
+  },
+  "helpKeys": {
+    "message": "Versuche Alt+Shift+K. Tastenkürzel von Firefox oder dem System können Vorrang haben."
+  },
+  "mit": {
+    "message": "MIT-Lizenz"
+  },
+  "privacy": {
+    "message": "Datenschutzerklärung"
+  },
+  "delPrefix": {
+    "message": "Löschen · "
+  },
+  "confirmDel": {
+    "message": "Löschen?"
+  },
+  "active": {
+    "message": "Ausgewählt · "
+  },
+  "saveError": {
+    "message": "Speichern fehlgeschlagen. Bitte erneut versuchen."
+  },
+  "colorHint": {
+    "message": "Farben auswählen oder HEX-Werte eingeben."
+  },
+  "frame": {
+    "message": "Rahmen"
+  },
+  "bar": {
+    "message": "Symbolleiste"
+  },
+  "text": {
+    "message": "Text"
+  },
+  "accent": {
+    "message": "Akzent"
+  },
+  "details": {
+    "message": "Details"
+  },
+  "textError": {
+    "message": "Textkontrast zu den Hintergründen erhöhen (4,5∶1)."
+  },
+  "accentError": {
+    "message": "Akzentkontrast zur Symbolleiste und zum Rahmen erhöhen (3∶1)."
+  },
+  "detailError": {
+    "message": "Detailkontrast zur Symbolleiste erhöhen (3∶1)."
+  },
+  "preview": {
+    "message": "Vorschau · Zum Anwenden in Firefox speichern."
+  },
+  "nameError": {
+    "message": "Einen eindeutigen Palettennamen wählen."
+  },
+  "backup": {
+    "message": "Einstellungen sichern"
+  },
+  "export": {
+    "message": "JSON exportieren"
+  },
+  "import": {
+    "message": "JSON importieren"
+  },
+  "invalid": {
+    "message": "Ungültige oder inkompatible Datei. Keine Änderungen vorgenommen."
+  },
+  "replace": {
+    "message": "Einstellungen und eigene Paletten durch die aus der Datei ersetzen? Deine Lesezeichen bleiben unverändert."
+  },
+  "restored": {
+    "message": "Einstellungen importiert."
+  },
+  "rollback": {
+    "message": "Import abgebrochen. Prüfe deine Firefox-Tastenkürzel."
+  },
+  "welcome": {
+    "message": "Willkommen bei Lemonice Pixel"
+  },
+  "guide": {
+    "message": "Kurzanleitung"
+  },
+  "intro": {
+    "message": "Öffne einen neuen Tab und verwandle deine Lesezeichen in eine bunte Tastatur."
+  },
+  "getStarted": {
+    "message": "Neuen Tab öffnen"
+  },
+  "customize": {
+    "message": "Anpassen"
+  },
+  "first": {
+    "message": "Wähle einen Startordner oder füge eine Website hinzu. Änderungen gelten auch für deine Firefox-Lesezeichen."
+  },
+  "second": {
+    "message": "Wähle eines von elf Designs, darunter Solid. Spalten und Ausrichtung findest du in den Einstellungen."
+  },
+  "third": {
+    "message": "Filtere und sortiere Tabs in der Seitenleiste oder wechsle über das Befehlsmenü zwischen Tabs."
+  },
+  "local": {
+    "message": "Farben und Einstellungen bleiben in deinem Profil. Für Suchanfragen wird die Standardsuchmaschine von Firefox verwendet."
+  },
+  "backupHint": {
+    "message": "Sichert Aussehen, Layout, Sichtbarkeit, Sortierung, Ordnerverweis und Tastenkürzel. Lesezeichen bleiben in Firefox."
+  },
+  "alignment": {
+    "message": "Textausrichtung"
+  },
+  "center": {
+    "message": "Zentriert"
+  },
+  "left": {
+    "message": "Links"
+  },
+  "right": {
+    "message": "Rechts"
+  },
+  "allPrefs": {
+    "message": "Alle Einstellungen"
+  },
+  "customColor": {
+    "message": "Eigene Farbe"
+  },
+  "value": {
+    "message": "Helligkeit"
+  },
+  "applyColor": {
+    "message": "Anwenden"
+  },
+  "showDate": {
+    "message": "Datum"
+  },
+  "showClock": {
+    "message": "Uhrzeit"
+  },
+  "showSearch": {
+    "message": "Suchleiste"
+  },
+  "includeFolders": {
+    "message": "Unterordner einbeziehen"
+  },
+  "defaultFolder": {
+    "message": "Speed Dial (automatisch)"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "visible": {
+    "message": "Auf der Seite anzeigen"
+  },
+  "palettes": {
+    "message": "Paletten"
+  },
+  "palette": {
+    "message": "Palette"
+  },
+  "sidebar": {
+    "message": "Seitenleiste"
+  },
+  "launcher": {
+    "message": "Befehlsmenü"
+  },
+  "nativeName": {
+    "message": "Deutsch"
+  },
+  "pixelTrail": {
+    "message": "Pixelspur"
+  }
+}

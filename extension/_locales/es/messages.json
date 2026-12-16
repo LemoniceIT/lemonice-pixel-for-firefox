@@ -1,0 +1,419 @@
+{
+  "description": {
+    "message": "Marcación rápida local para nuevas pestañas con once temas de teclas, paletas de Firefox, gestor de pestañas y lanzador de comandos."
+  },
+  "newTab": {
+    "message": "Nueva pestaña"
+  },
+  "tabs": {
+    "message": "Pestañas"
+  },
+  "tab": {
+    "message": "Pestaña"
+  },
+  "tabCount": {
+    "message": " pestañas"
+  },
+  "tabsLower": {
+    "message": "pestañas"
+  },
+  "sidebarTitle": {
+    "message": "Pixel · Pestañas"
+  },
+  "settings": {
+    "message": "Ajustes"
+  },
+  "keyTheme": {
+    "message": "Tema de las teclas"
+  },
+  "close": {
+    "message": "Cerrar"
+  },
+  "settingsAction": {
+    "message": "Paletas y atajos"
+  },
+  "searchHint": {
+    "message": "Buscar en la web o escribir una dirección"
+  },
+  "search": {
+    "message": "Buscar"
+  },
+  "folders": {
+    "message": "Carpetas"
+  },
+  "filterBookmarks": {
+    "message": "Filtrar marcadores"
+  },
+  "columns": {
+    "message": "Columnas"
+  },
+  "defaults": {
+    "message": "Predeterminado"
+  },
+  "order": {
+    "message": "Orden"
+  },
+  "manual": {
+    "message": "Manual"
+  },
+  "recent": {
+    "message": "Recientes"
+  },
+  "folderPlus": {
+    "message": "＋ Carpeta"
+  },
+  "sitePlus": {
+    "message": "＋ Sitio"
+  },
+  "homeFolder": {
+    "message": "Carpeta inicial"
+  },
+  "name": {
+    "message": "Nombre"
+  },
+  "address": {
+    "message": "Dirección"
+  },
+  "folder": {
+    "message": "Carpeta"
+  },
+  "remove": {
+    "message": "Eliminar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "useFolder": {
+    "message": "Usar carpeta"
+  },
+  "unlimited": {
+    "message": "Auto"
+  },
+  "searchBlocked": {
+    "message": "Dirección no válida o confidencial. No se envió la búsqueda."
+  },
+  "subfolders": {
+    "message": "Subcarpetas de "
+  },
+  "bookmarks": {
+    "message": "Marcadores"
+  },
+  "editFolder": {
+    "message": "Editar carpeta"
+  },
+  "empty": {
+    "message": "Sin resultados"
+  },
+  "emptyFolder": {
+    "message": "Añade un sitio o elige una carpeta de marcadores."
+  },
+  "items": {
+    "message": " elementos"
+  },
+  "dragHint": {
+    "message": " · Arrastra para reordenar"
+  },
+  "edit": {
+    "message": "Editar "
+  },
+  "add": {
+    "message": "Añadir "
+  },
+  "folderLower": {
+    "message": "carpeta"
+  },
+  "siteLower": {
+    "message": "sitio"
+  },
+  "emptyOnly": {
+    "message": "Solo se pueden eliminar carpetas vacías."
+  },
+  "deleteStart": {
+    "message": "¿Eliminar «"
+  },
+  "deleteEnd": {
+    "message": "» también de los marcadores de Firefox?"
+  },
+  "enterName": {
+    "message": "Escribe un nombre."
+  },
+  "enterUrl": {
+    "message": "Escribe una dirección HTTP o HTTPS válida."
+  },
+  "error": {
+    "message": "No se pudo completar la acción"
+  },
+  "tabFilter": {
+    "message": "Filtrar pestañas"
+  },
+  "tabFilterHint": {
+    "message": "Filtrar pestañas…"
+  },
+  "pin": {
+    "message": "Fijar"
+  },
+  "unpin": {
+    "message": "Desfijar"
+  },
+  "unmute": {
+    "message": "Activar sonido"
+  },
+  "mute": {
+    "message": "Silenciar"
+  },
+  "closeTab": {
+    "message": "Cerrar pestaña"
+  },
+  "commandHint": {
+    "message": "Comandos, paletas y pestañas…"
+  },
+  "commandKeys": {
+    "message": "↑ ↓ Mover　 ↵ Ejecutar　 Esc Cerrar"
+  },
+  "openDial": {
+    "message": "Abrir Speed Dial"
+  },
+  "manage": {
+    "message": "Gestionar pestañas"
+  },
+  "savePage": {
+    "message": "Guardar página en Speed Dial"
+  },
+  "saveShort": {
+    "message": "Guardar página"
+  },
+  "saveDial": {
+    "message": "Guardar en Speed Dial"
+  },
+  "addLink": {
+    "message": "Añadir enlace a Speed Dial"
+  },
+  "next": {
+    "message": "Siguiente paleta"
+  },
+  "contextSearch": {
+    "message": "Buscar «%s»"
+  },
+  "notSent": {
+    "message": "Selección no enviada"
+  },
+  "openSite": {
+    "message": "Abre primero un sitio HTTP o HTTPS"
+  },
+  "exists": {
+    "message": "Ya guardado"
+  },
+  "saved": {
+    "message": "Guardado en Speed Dial"
+  },
+  "manager": {
+    "message": "Gestor de pestañas"
+  },
+  "unassigned": {
+    "message": "Sin asignar"
+  },
+  "duplicate": {
+    "message": "Atajo ya asignado"
+  },
+  "updated": {
+    "message": "Atajo actualizado"
+  },
+  "saveShortcut": {
+    "message": "Guardar atajo"
+  },
+  "resetShortcut": {
+    "message": "Restablecer atajo"
+  },
+  "sample": {
+    "message": "⌕　Buscar o escribir una dirección"
+  },
+  "animated": {
+    "message": "Píxeles animados"
+  },
+  "createPalette": {
+    "message": "＋ Crear a partir de la paleta actual"
+  },
+  "newPalette": {
+    "message": "NUEVA PALETA"
+  },
+  "paletteName": {
+    "message": "Nombre de la paleta"
+  },
+  "saveApply": {
+    "message": "Guardar y aplicar"
+  },
+  "shortcuts": {
+    "message": "Atajos"
+  },
+  "helpKeys": {
+    "message": "Prueba una combinación como Alt+Shift+K. Los atajos de Firefox o del sistema pueden tener prioridad."
+  },
+  "mit": {
+    "message": "Licencia MIT"
+  },
+  "privacy": {
+    "message": "Política de privacidad"
+  },
+  "delPrefix": {
+    "message": "Eliminar "
+  },
+  "confirmDel": {
+    "message": "¿Eliminar?"
+  },
+  "active": {
+    "message": "Selección · "
+  },
+  "saveError": {
+    "message": "Error al guardar. Inténtalo de nuevo."
+  },
+  "colorHint": {
+    "message": "Elige colores o introduce valores HEX."
+  },
+  "frame": {
+    "message": "Marco"
+  },
+  "bar": {
+    "message": "Barra de herramientas"
+  },
+  "text": {
+    "message": "Texto"
+  },
+  "accent": {
+    "message": "Acento"
+  },
+  "details": {
+    "message": "Detalles"
+  },
+  "textError": {
+    "message": "Aumenta el contraste del texto con los fondos (4,5∶1)."
+  },
+  "accentError": {
+    "message": "Aumenta el contraste del acento con la barra y el marco (3∶1)."
+  },
+  "detailError": {
+    "message": "Aumenta el contraste de los detalles con la barra (3∶1)."
+  },
+  "preview": {
+    "message": "Vista previa · Guarda para aplicar a Firefox."
+  },
+  "nameError": {
+    "message": "Elige un nombre de paleta único."
+  },
+  "backup": {
+    "message": "Copia de los ajustes"
+  },
+  "export": {
+    "message": "Exportar JSON"
+  },
+  "import": {
+    "message": "Importar JSON"
+  },
+  "invalid": {
+    "message": "Archivo incompatible o no válido. No se aplicaron cambios."
+  },
+  "replace": {
+    "message": "¿Reemplazar los ajustes y las paletas personalizadas por los del archivo? Tus marcadores no cambiarán."
+  },
+  "restored": {
+    "message": "Ajustes importados."
+  },
+  "rollback": {
+    "message": "Importación cancelada. Revisa los atajos de Firefox."
+  },
+  "welcome": {
+    "message": "Te damos la bienvenida a Lemonice Pixel"
+  },
+  "guide": {
+    "message": "Guía rápida"
+  },
+  "intro": {
+    "message": "Abre una pestaña nueva y convierte tus marcadores en un teclado de colores."
+  },
+  "getStarted": {
+    "message": "Abrir nueva pestaña"
+  },
+  "customize": {
+    "message": "Personalizar"
+  },
+  "first": {
+    "message": "Elige una carpeta inicial o añade un sitio. Los cambios también se aplican a los marcadores de Firefox."
+  },
+  "second": {
+    "message": "Elige uno de los once temas, incluido Solid. Ajusta las columnas y la alineación en Ajustes."
+  },
+  "third": {
+    "message": "Filtra y organiza pestañas en la barra lateral o cambia de pestaña con el lanzador."
+  },
+  "local": {
+    "message": "Los colores y ajustes se quedan en tu perfil. Las búsquedas usan el buscador predeterminado de Firefox."
+  },
+  "backupHint": {
+    "message": "Guarda el aspecto, la disposición, la visibilidad, el orden, la referencia a la carpeta y los atajos. Los marcadores permanecen en Firefox."
+  },
+  "alignment": {
+    "message": "Alineación del texto"
+  },
+  "center": {
+    "message": "Centro"
+  },
+  "left": {
+    "message": "Izquierda"
+  },
+  "right": {
+    "message": "Derecha"
+  },
+  "allPrefs": {
+    "message": "Todos los ajustes"
+  },
+  "customColor": {
+    "message": "Color personalizado"
+  },
+  "value": {
+    "message": "Brillo"
+  },
+  "applyColor": {
+    "message": "Aplicar"
+  },
+  "showDate": {
+    "message": "Fecha"
+  },
+  "showClock": {
+    "message": "Hora"
+  },
+  "showSearch": {
+    "message": "Barra de búsqueda"
+  },
+  "includeFolders": {
+    "message": "Incluir subcarpetas"
+  },
+  "defaultFolder": {
+    "message": "Speed Dial (automática)"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "visible": {
+    "message": "Mostrar en la página"
+  },
+  "palettes": {
+    "message": "Paletas"
+  },
+  "palette": {
+    "message": "Paleta"
+  },
+  "sidebar": {
+    "message": "Barra lateral"
+  },
+  "launcher": {
+    "message": "Lanzador"
+  },
+  "nativeName": {
+    "message": "Español"
+  },
+  "pixelTrail": {
+    "message": "Estela de píxeles"
+  }
+}

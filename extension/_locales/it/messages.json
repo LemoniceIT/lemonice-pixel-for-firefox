@@ -1,0 +1,419 @@
+{
+  "description": {
+    "message": "Nuova scheda con Speed Dial locale, undici temi per i tasti, palette per Firefox, gestore schede e launcher."
+  },
+  "newTab": {
+    "message": "Nuova scheda"
+  },
+  "tabs": {
+    "message": "Schede"
+  },
+  "tab": {
+    "message": "Scheda"
+  },
+  "tabCount": {
+    "message": " schede"
+  },
+  "tabsLower": {
+    "message": "schede"
+  },
+  "sidebarTitle": {
+    "message": "Pixel · Schede"
+  },
+  "settings": {
+    "message": "Impostazioni"
+  },
+  "keyTheme": {
+    "message": "Tema dei tasti"
+  },
+  "close": {
+    "message": "Chiudi"
+  },
+  "settingsAction": {
+    "message": "Palette e scorciatoie"
+  },
+  "searchHint": {
+    "message": "Cerca sul Web o inserisci un indirizzo"
+  },
+  "search": {
+    "message": "Cerca"
+  },
+  "folders": {
+    "message": "Cartelle"
+  },
+  "filterBookmarks": {
+    "message": "Filtra preferiti"
+  },
+  "columns": {
+    "message": "Colonne"
+  },
+  "defaults": {
+    "message": "Predefinite"
+  },
+  "order": {
+    "message": "Ordina"
+  },
+  "manual": {
+    "message": "Manuale"
+  },
+  "recent": {
+    "message": "Recenti"
+  },
+  "folderPlus": {
+    "message": "＋ Cartella"
+  },
+  "sitePlus": {
+    "message": "＋ Sito"
+  },
+  "homeFolder": {
+    "message": "Cartella iniziale"
+  },
+  "name": {
+    "message": "Nome"
+  },
+  "address": {
+    "message": "Indirizzo"
+  },
+  "folder": {
+    "message": "Cartella"
+  },
+  "remove": {
+    "message": "Elimina"
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "useFolder": {
+    "message": "Usa cartella"
+  },
+  "unlimited": {
+    "message": "Auto"
+  },
+  "searchBlocked": {
+    "message": "Indirizzo non valido o riservato. Nessuna ricerca inviata."
+  },
+  "subfolders": {
+    "message": "Sottocartelle di "
+  },
+  "bookmarks": {
+    "message": "Preferiti"
+  },
+  "editFolder": {
+    "message": "Modifica cartella"
+  },
+  "empty": {
+    "message": "Nessun risultato"
+  },
+  "emptyFolder": {
+    "message": "Usa ＋ Sito o scegli una cartella di segnalibri."
+  },
+  "items": {
+    "message": " elementi"
+  },
+  "dragHint": {
+    "message": " · Trascina per riordinare"
+  },
+  "edit": {
+    "message": "Modifica "
+  },
+  "add": {
+    "message": "Aggiungi "
+  },
+  "folderLower": {
+    "message": "cartella"
+  },
+  "siteLower": {
+    "message": "sito"
+  },
+  "emptyOnly": {
+    "message": "Puoi eliminare solo una cartella vuota."
+  },
+  "deleteStart": {
+    "message": "Eliminare «"
+  },
+  "deleteEnd": {
+    "message": "» anche dai segnalibri di Firefox?"
+  },
+  "enterName": {
+    "message": "Inserisci un nome."
+  },
+  "enterUrl": {
+    "message": "Inserisci un URL http o https valido."
+  },
+  "error": {
+    "message": "Operazione non riuscita"
+  },
+  "tabFilter": {
+    "message": "Filtra schede"
+  },
+  "tabFilterHint": {
+    "message": "Filtra schede…"
+  },
+  "pin": {
+    "message": "Fissa"
+  },
+  "unpin": {
+    "message": "Sblocca"
+  },
+  "unmute": {
+    "message": "Riattiva audio"
+  },
+  "mute": {
+    "message": "Silenzia"
+  },
+  "closeTab": {
+    "message": "Chiudi scheda"
+  },
+  "commandHint": {
+    "message": "Comandi, palette e schede…"
+  },
+  "commandKeys": {
+    "message": "↑ ↓ Sposta　 ↵ Esegui　 Esc Chiudi"
+  },
+  "openDial": {
+    "message": "Apri Speed Dial"
+  },
+  "manage": {
+    "message": "Gestisci schede"
+  },
+  "savePage": {
+    "message": "Salva pagina in Speed Dial"
+  },
+  "saveShort": {
+    "message": "Salva pagina"
+  },
+  "saveDial": {
+    "message": "Salva in Speed Dial"
+  },
+  "addLink": {
+    "message": "Aggiungi link a Speed Dial"
+  },
+  "next": {
+    "message": "Palette successiva"
+  },
+  "contextSearch": {
+    "message": "Cerca «%s»"
+  },
+  "notSent": {
+    "message": "Selezione non inviata"
+  },
+  "openSite": {
+    "message": "Apri prima un sito HTTP o HTTPS"
+  },
+  "exists": {
+    "message": "Già presente"
+  },
+  "saved": {
+    "message": "Salvato in Speed Dial"
+  },
+  "manager": {
+    "message": "Gestore schede"
+  },
+  "unassigned": {
+    "message": "Non assegnata"
+  },
+  "duplicate": {
+    "message": "Scorciatoia già assegnata"
+  },
+  "updated": {
+    "message": "Scorciatoia aggiornata"
+  },
+  "saveShortcut": {
+    "message": "Salva scorciatoia"
+  },
+  "resetShortcut": {
+    "message": "Ripristina scorciatoia"
+  },
+  "sample": {
+    "message": "⌕　Cerca o digita un indirizzo"
+  },
+  "animated": {
+    "message": "Pixel animati"
+  },
+  "createPalette": {
+    "message": "＋ Crea dalla palette attiva"
+  },
+  "newPalette": {
+    "message": "NUOVA PALETTE"
+  },
+  "paletteName": {
+    "message": "Nome della palette"
+  },
+  "saveApply": {
+    "message": "Salva e applica"
+  },
+  "shortcuts": {
+    "message": "Scorciatoie"
+  },
+  "helpKeys": {
+    "message": "Usa combinazioni come Alt+Shift+K. I tasti riservati da Firefox o dal sistema possono avere la precedenza."
+  },
+  "mit": {
+    "message": "Licenza MIT"
+  },
+  "privacy": {
+    "message": "Informativa privacy"
+  },
+  "delPrefix": {
+    "message": "Elimina "
+  },
+  "confirmDel": {
+    "message": "Elimina?"
+  },
+  "active": {
+    "message": "Selezionata · "
+  },
+  "saveError": {
+    "message": "Salvataggio non riuscito. Riprova."
+  },
+  "colorHint": {
+    "message": "Modifica i campioni o inserisci i codici HEX."
+  },
+  "frame": {
+    "message": "Cornice"
+  },
+  "bar": {
+    "message": "Barra"
+  },
+  "text": {
+    "message": "Testo"
+  },
+  "accent": {
+    "message": "Accento"
+  },
+  "details": {
+    "message": "Dettagli"
+  },
+  "textError": {
+    "message": "Aumenta il contrasto tra testo e sfondi (4,5∶1)."
+  },
+  "accentError": {
+    "message": "Aumenta il contrasto dell’accento su barra e cornice (3∶1)."
+  },
+  "detailError": {
+    "message": "Aumenta il contrasto dei dettagli sulla barra (3∶1)."
+  },
+  "preview": {
+    "message": "Anteprima · Salva per applicare a Firefox."
+  },
+  "nameError": {
+    "message": "Scegli un nome nuovo per la palette."
+  },
+  "backup": {
+    "message": "Backup delle impostazioni"
+  },
+  "export": {
+    "message": "Esporta JSON"
+  },
+  "import": {
+    "message": "Importa JSON"
+  },
+  "invalid": {
+    "message": "File non valido o incompatibile. Nessuna modifica applicata."
+  },
+  "replace": {
+    "message": "Sostituire le impostazioni e le palette personalizzate con quelle del file? I segnalibri resteranno invariati."
+  },
+  "restored": {
+    "message": "Impostazioni importate."
+  },
+  "rollback": {
+    "message": "Importazione annullata. Verifica le scorciatoie di Firefox."
+  },
+  "welcome": {
+    "message": "Benvenuto in Lemonice Pixel"
+  },
+  "guide": {
+    "message": "Guida rapida"
+  },
+  "intro": {
+    "message": "Apri una nuova scheda e trasforma i tuoi segnalibri in una tastiera a colori."
+  },
+  "getStarted": {
+    "message": "Apri la nuova scheda"
+  },
+  "customize": {
+    "message": "Personalizza"
+  },
+  "first": {
+    "message": "Scegli la cartella iniziale o aggiungi un sito. Le modifiche aggiornano i segnalibri di Firefox."
+  },
+  "second": {
+    "message": "Scegli uno degli undici temi, incluso Solid. In Impostazioni puoi cambiare colonne e allineamento."
+  },
+  "third": {
+    "message": "Filtra e riordina le schede nella barra laterale oppure usa il launcher per passare da una scheda all’altra."
+  },
+  "local": {
+    "message": "Colori e impostazioni restano nel profilo. Le ricerche usano il motore predefinito di Firefox."
+  },
+  "backupHint": {
+    "message": "Salva aspetto, disposizione, visibilità, ordine, riferimento alla cartella e scorciatoie. I segnalibri restano in Firefox."
+  },
+  "alignment": {
+    "message": "Allineamento testo"
+  },
+  "center": {
+    "message": "Centrato"
+  },
+  "left": {
+    "message": "Sinistra"
+  },
+  "right": {
+    "message": "Destra"
+  },
+  "allPrefs": {
+    "message": "Tutte le impostazioni"
+  },
+  "customColor": {
+    "message": "Colore personalizzato"
+  },
+  "value": {
+    "message": "Luminosità"
+  },
+  "applyColor": {
+    "message": "Applica"
+  },
+  "showDate": {
+    "message": "Data"
+  },
+  "showClock": {
+    "message": "Ora"
+  },
+  "showSearch": {
+    "message": "Barra di ricerca"
+  },
+  "includeFolders": {
+    "message": "Includi sottocartelle"
+  },
+  "defaultFolder": {
+    "message": "Speed Dial (automatica)"
+  },
+  "language": {
+    "message": "Lingua"
+  },
+  "visible": {
+    "message": "Mostra nella pagina"
+  },
+  "palettes": {
+    "message": "Palette"
+  },
+  "palette": {
+    "message": "Palette"
+  },
+  "sidebar": {
+    "message": "Barra laterale"
+  },
+  "launcher": {
+    "message": "Launcher"
+  },
+  "nativeName": {
+    "message": "Italiano"
+  },
+  "pixelTrail": {
+    "message": "Scia di pixel"
+  }
+}

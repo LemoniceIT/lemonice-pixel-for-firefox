@@ -1,0 +1,8 @@
+body{width:420px;max-width:100vw;padding:15px}
+.prompt{margin:14px 0;background:var(--field);border-radius:5px;padding:4px 10px;border:1px solid var(--accent)}
+#cmd{outline:none;border:none}
+main{max-height:353px;overflow:auto;scrollbar-width:thin}
+main button{width:100%;display:flex;align-items:center;text-align:left;background:transparent;border-color:transparent;padding:8px;gap:12px}
+main small{font-size:11px}
+footer{padding-top:12px}
+.dot{width:10px;height:10px;background:var(--accent)}

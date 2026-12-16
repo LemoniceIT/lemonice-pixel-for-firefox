@@ -1,0 +1,14 @@
+body{padding:12px;font-size:13px}
+header{margin-bottom:14px}
+h2{font-size:11px;letter-spacing:1px}
+button{border-color:transparent;padding:6px;background:transparent}
+.tab{border-left:3px solid transparent;gap:1px;margin:3px 0}
+.tab.active{background:var(--bar);border-color:var(--accent)}
+.tab:hover{background-color:var(--bar)}
+.go{text-align:left;display:block}
+.go span,.go small{display:block}
+.go small{font-size:10px}
+.tab .danger:hover{color:var(--on);background:var(--detail)}
+.tab button:not(.go){font-size:13px;padding:4px}
+#tabs{padding-bottom:35px}
+@media(max-width:250px){.tab{flex-wrap:wrap}.go{flex-basis:100%}.paletteName{display:none}}

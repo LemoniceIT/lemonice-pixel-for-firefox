@@ -1,0 +1,64 @@
+Lemonice Pixel Privacy Policy
+Effective December 16, 2026
+
+Lemonice Pixel is a Firefox extension developed by Lemonice. It processes your bookmarks, tab information and preferences
+locally. The developer receives no personal data from the extension.
+There are no analytics, advertising services, tracking pixels or remote
+configuration services.
+
+What happens in Firefox
+
+• Bookmarks. Speed Dial reads bookmark titles, addresses and folders to
+  display and filter your shortcuts. The folder selector reads the bookmark
+  tree. Adding, editing, moving or deleting a shortcut changes the actual
+  Firefox bookmark. Firefox Sync may synchronize these changes according
+  to your Firefox settings.
+• Tabs. The sidebar and launcher read tab titles, addresses and status in
+  the current window. You can use them to find, activate, pin, mute, move
+  or close tabs. Lemonice Pixel does not keep a browsing history.
+• Appearance. Firefox applies the theme you choose. The extension generates
+  tile colors from grid positions. Fonts, graphics and styles are bundled
+  with the extension. It does not visit your bookmarks to obtain images,
+  icons or screenshots.
+• Menus and keyboard shortcuts. The extension uses Firefox commands to
+  carry out actions you request. Firefox manages shortcut assignments.
+
+When you choose to go online
+
+Opening a link or submitting a web address directs Firefox to the website.
+Submitting a web search or choosing the search command for selected text
+asks Firefox to send that text to your default search engine. The site or
+search provider then handles the request under its own privacy policy.
+Lemonice Pixel does not send a copy to the developer. Filtering bookmarks
+and tabs is local. The extension does not request search suggestions.
+
+Storage and removal
+
+Firefox stores your interface language, theme, custom palettes, tile style and color,
+text alignment, column count, visibility and subfolder preferences,
+sort order and selected folder identifier in local extension storage.
+Firefox also stores whether the welcome page has already been offered.
+These settings remain until changed or cleared. On installation, update
+and browser startup, Lemonice Pixel checks for and removes obsolete
+thumbnail data and associated download records from earlier builds.
+
+Settings backups
+
+If you choose to export settings, Firefox saves a JSON file containing
+your preferences, custom palette names and colors, keyboard shortcuts
+and, if set, a bookmark folder identifier. It does not include bookmark
+titles, website addresses from your bookmarks, tab lists or history.
+Import reads the file you select locally and asks before replacing your
+settings. It does not change your bookmarks. Exported files remain on
+your device after uninstall unless you delete them yourself.
+
+You can disable or remove the extension in Firefox’s Add-ons Manager.
+Firefox normally removes local extension storage on uninstall. Bookmarks
+you created or changed remain in Firefox. Uninstalling the extension does
+not undo those changes or clear your browser history, backups or Sync data.
+
+Contact
+
+For privacy questions, use the contact page on the developer’s website
+https://lemonice.altervista.org/ . Please do not send private URLs,
+bookmark lists or screenshots containing personal information.
