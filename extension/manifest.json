@@ -5,7 +5,7 @@
   "description": "__MSG_description__",
   "browser_specific_settings": {
     "gecko": {
-      "id": "pixel@lemonice.altervista.org",
+      "id": "{6815fd12-6a69-493f-ac7a-c5cf551a8238}",
       "strict_min_version": "162.0",
       "data_collection_permissions": {
         "required": [
