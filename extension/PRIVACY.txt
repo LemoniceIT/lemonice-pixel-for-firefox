@@ -57,6 +57,8 @@ not undo those changes or clear your browser history, backups or Sync data.
 
 Contact
 
-For privacy questions, use the contact page on the developer’s website
-https://lemonice.altervista.org/ . Please do not send private URLs,
-bookmark lists or screenshots containing personal information.
+For general privacy questions, use GitHub Issues.
+https://github.com/LemoniceIT/lemonice-pixel-for-firefox/issues
+
+Issues are public. Please do not post personal information, private URLs,
+bookmark lists or screenshots containing sensitive details.
