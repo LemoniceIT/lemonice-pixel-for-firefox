@@ -1,11 +1,5 @@
 const B=browser.bookmarks,S=browser.storage.local;
-async function removeOldMedia(){
- const keys=S.getKeys?await S.getKeys():Object.keys(await S.get(null));
- const obsolete=keys.filter(k=>k==='openGraph'||/^(pic|failed|legacy|source):/.test(k));
- if(obsolete.length)await S.remove(obsolete);
-}
 async function restore(){
- await removeOldMedia();
  const {state=initial}=await S.get('state');await apply(state);
 }
 async function menus(){

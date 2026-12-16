@@ -38,9 +38,7 @@ Firefox stores your interface language, theme, custom palettes, tile style and c
 text alignment, column count, visibility and subfolder preferences,
 sort order and selected folder identifier in local extension storage.
 Firefox also stores whether the welcome page has already been offered.
-These settings remain until changed or cleared. On installation, update
-and browser startup, Lemonice Pixel checks for and removes obsolete
-thumbnail data and associated download records from earlier builds.
+These settings remain until changed or cleared.
 
 Settings backups
 

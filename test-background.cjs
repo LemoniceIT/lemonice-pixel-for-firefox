@@ -2,7 +2,7 @@ const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/st
 const db={},nodes=[],menus=[],ev={addListener(){}};
 const browser={runtime:{onInstalled:ev,onStartup:ev,onMessage:ev},commands:{onCommand:ev},
  menus:{onClicked:ev,removeAll:async()=>{},create:x=>menus.push(x)},
- storage:{onChanged:ev,local:{getKeys:async()=>Object.keys(db),remove:async keys=>keys.forEach(k=>delete db[k]),get:async k=>({[k]:db[k]}),set:async d=>Object.assign(db,d)}},
+ storage:{onChanged:ev,local:{get:async k=>({[k]:db[k]}),set:async d=>Object.assign(db,d)}},
  bookmarks:{onRemoved:ev,get:async id=>nodes.filter(n=>n.id===id),getChildren:async p=>nodes.filter(n=>n.parentId===p),
  search:async({title})=>nodes.filter(n=>n.title===title),
  create:async d=>{let n={...d,id:String(nodes.length+1),type:d.url?'bookmark':'folder'};nodes.push(n);return n}},
@@ -11,9 +11,13 @@ const ctx={browser,URL,console};
 const opened=[];browser.tabs={create:async opts=>opened.push(opts.url)};browser.runtime.getURL=v=>v;
 vm.runInNewContext(['catalogs','i18n','routes','theme','background'].map(x=>fs.readFileSync('extension/'+x+'.js','utf8')).join('\n'),ctx);
 (async()=>{
- Object.assign(db,{'pic:1':'temp','source:1':'tmp','failed:2':'url','legacy:3':'data',openGraph:true,rootId:'bookmark',columns:'fluid',keyTheme:'Fade'});
- await ctx.removeOldMedia();await ctx.removeOldMedia();
- assert.deepEqual(db,{rootId:'bookmark',columns:'fluid',keyTheme:'Fade'});delete db.rootId;
+ Object.assign(db,{rootId:'bookmark',columns:'fluid',keyTheme:'Fade'});
+ const saved={...db};
+ await ctx.restore();
+ const {theme,...preferences}=db;
+ assert.ok(theme.colors.frame);
+ assert.deepEqual(preferences,saved);
+ delete db.rootId;
  for(const v of ['https://demo:example@site.example/path','file:///example/document','C:/Users/Example/test','javascript:alert(1)','about:config','data:text/plain,abc','demo:pass@server','~/Documents','/private/doc','https://','http://user@site.org'])assert.equal(ctx.destination(v),null,v);
  assert.equal(ctx.destination('firefox themes').query,'firefox themes');
  assert.equal(ctx.destination('site.example/page').url,'https://site.example/page');
