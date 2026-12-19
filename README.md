@@ -2,6 +2,8 @@
 
 Lemonice Pixel is a Firefox extension that replaces the new tab page with a customizable, keycap-style bookmark dashboard and applies a matching browser theme.
 
+**[Add Lemonice Pixel to Firefox](https://addons.mozilla.org/addon/lemonice-pixel/)** · Now available on Firefox Add-ons.
+
 ![Tokyo Night palette with Rainbow keycaps](screenshots/tokyo-night.webp)
 
 ## Features
@@ -26,7 +28,11 @@ Lemonice Pixel is a Firefox extension that replaces the new tab page with a cust
 
 ## Installation
 
-To try the extension locally:
+Open the [Lemonice Pixel listing on Firefox Add-ons](https://addons.mozilla.org/addon/lemonice-pixel/) in Firefox desktop and click **Add to Firefox**. No manual download or temporary installation is required.
+
+### Local development
+
+To try the extension from source:
 
 1. Clone or download this repository and extract it if necessary.
 2. Open `about:debugging#/runtime/this-firefox` in Firefox desktop.
