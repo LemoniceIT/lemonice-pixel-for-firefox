@@ -117,7 +117,7 @@ function tabsFor(active){
     tab.oncontextmenu=e=>{e.preventDefault();edit(n,true)};
     tab.ondragover=e=>e.preventDefault();
     tab.ondrop=e=>{e.preventDefault();const id=e.dataTransfer.getData('application/x-pixel-id');
-     if(items.some(x=>x.id===id&&x.type==='bookmark'))run(async()=>{await B.move(id,{parentId:n.id});await refresh()})};
+     if(items.some(x=>x.id===id&&x.type==='bookmark'))run(async()=>{if(!await usableFolder(n.id))throw Error(msg('invalidFolder'));await B.move(id,{parentId:n.id});await refresh()})};
    }
    nav.append(tab);
   }
@@ -128,6 +128,7 @@ async function refresh(){
  const version=++serial,base=await root(false);
  const tree=!base?null:includeChildren?(await B.getSubTree(base.id))[0]:
   {...base,children:(await B.getChildren(base.id)).filter(n=>n.type==='bookmark')};
+ if(tree)excludeTrash(tree,(await S.get('trashId')).trashId);
  if(version!==serial)return;
  home=tree;folders=home?walk(home):[];
  const active=folders.find(f=>f.n.id===here)||folders[0];
@@ -169,7 +170,7 @@ function tile(n,index,manual){
   a.ondragstart=e=>e.dataTransfer.setData('application/x-pixel-id',n.id);
   card.ondragover=e=>e.preventDefault();
   card.ondrop=e=>{e.preventDefault();const id=e.dataTransfer.getData('application/x-pixel-id');
-   if(id!==n.id&&items.some(x=>x.id===id))run(async()=>{await B.move(id,{parentId:here,index:n.index});await refresh()})};
+   if(id!==n.id&&items.some(x=>x.id===id))run(async()=>{if(!await usableFolder(here))throw Error(msg('invalidFolder'));await B.move(id,{parentId:here,index:n.index});await refresh()})};
  }
  return card;
 }
@@ -181,14 +182,17 @@ function edit(n,folder){
  fill($('#dest'),folders.filter(f=>!f.path.some(x=>x.id===n?.id)),n?.parentId||here);
  $('#remove').onclick=()=>attempt(async()=>{
   if(folder&&n.children?.length)throw Error(msg('emptyOnly'));
-  if(!confirm(msg('deleteStart')+n.title+msg('deleteEnd')))return;
-  await B.remove(n.id);$('#edit').close();await refresh();
+  if(!confirm(msg('deleteStart')+(n.title||n.url||msg('folder'))+msg('deleteEnd')))return;
+  await browser.runtime.sendMessage({type:'trashMove',id:n.id,parentId:n.parentId});
+  offerUndo(n.id);$('#edit').close();await refresh();
  });
  $('#editor').onsubmit=e=>{
   e.preventDefault();attempt(async()=>{
    const title=$('#title').value.trim();if(!title)throw Error(msg('enterName'));
    const url=webURL($('#url').value);if(!folder&&!url)throw Error(msg('enterUrl'));
    const parentId=$('#dest').value||(await root(true)).id;
+   if((folder&&title===trashName)||!await usableFolder(parentId))throw Error(msg('invalidFolder'));
+   if(n&&!await usableFolder(n.parentId))throw Error(msg('invalidFolder'));
    const data=folder?{title}:{title,url:url.href};
 
    if(n){
@@ -201,8 +205,9 @@ function edit(n,folder){
  $('#edit').showModal();
 }
 async function attempt(fn){
- const submit=$('#editor .primary');submit.disabled=true;
- try{await fn()}catch(err){$('#error').textContent=err.message}finally{submit.disabled=false}
+ const submit=$('#editor .primary'),remove=$('#remove');if(submit.disabled)return;
+ submit.disabled=remove.disabled=true;
+ try{await fn()}catch(err){$('#error').textContent=err.message}finally{submit.disabled=remove.disabled=false}
 }
 $('#add').onclick=()=>edit(null,false);$('#folder').onclick=()=>edit(null,true);
 $('#cancel').onclick=()=>$('#edit').close();

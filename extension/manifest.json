@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Lemonice Pixel",
-  "version": "2.3.0",
+  "version": "2.5.0",
   "description": "__MSG_description__",
   "browser_specific_settings": {
     "gecko": {
@@ -45,8 +45,13 @@
       "i18n.js",
       "routes.js",
       "theme.js",
-      "background.js"
+      "folders.js",
+      "background.js",
+      "trash.js"
     ]
+  },
+  "chrome_settings_overrides": {
+    "homepage": "dial.html"
   },
   "chrome_url_overrides": {
     "newtab": "dial.html"

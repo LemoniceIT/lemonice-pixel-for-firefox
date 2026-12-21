@@ -25,12 +25,11 @@ browser.runtime.onInstalled.addListener(installed);
 browser.runtime.onStartup.addListener(restore);
 async function getRoot(create=false){
  const {rootId}=await S.get('rootId');
- if(rootId){
-   const node=await B.get(rootId).catch(()=>[]);
-   if(node[0]?.type==='folder')return node[0];
+ const selected=await usableFolder(rootId);
+ if(selected)return selected;
+ for(const n of await B.search({title:'Speed Dial'})){
+  if(n.type==='folder'&&await usableFolder(n.id))return n;
  }
- const found=(await B.search({title:'Speed Dial'})).find(x=>x.type==='folder');
- if(found)return found;
  if(create){
   const folder=await B.create({title:'Speed Dial'});
   await S.set({rootId:folder.id});return folder;
@@ -76,6 +75,7 @@ async function signal(task){
 browser.menus.onClicked.addListener((info,tab)=>signal(execute(info.menuItemId,tab,info)));
 browser.commands.onCommand.addListener((id,tab)=>signal(execute(id,tab)));
 browser.runtime.onMessage.addListener(m=>{
+ if(['trashList','trashMove','trashRestore'].includes(m.type))return queueTrash(m);
  if(m.type==='root')return root(m.create);
  if(m.type==='run')return execute(m.id);
 });

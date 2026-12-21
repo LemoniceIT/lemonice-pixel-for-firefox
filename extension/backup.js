@@ -62,8 +62,7 @@ async function restoreSettings(file){
  try{payload=validate(JSON.parse(await file.text()))}catch{throw Error(msg('invalid'))}
  const {settings,bindings}=payload;
  if(settings.rootId){
-  const folder=await browser.bookmarks.get(settings.rootId).catch(()=>[]);
-  if(folder[0]?.type!=='folder')delete settings.rootId;
+  if(!await usableFolder(settings.rootId))delete settings.rootId;
  }
  if(!confirm(msg('replace')))return;
  const prev=await snapshot();

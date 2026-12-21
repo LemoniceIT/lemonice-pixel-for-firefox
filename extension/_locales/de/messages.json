@@ -1,6 +1,6 @@
 {
   "description": {
-    "message": "Lokale Schnellwahl für neue Tabs mit elf Tastendesigns, Firefox-Farbpaletten, Tab-Verwaltung und Befehlsmenü."
+    "message": "Ersetzt die Firefox-Startseite und neue Tabs durch eine anpassbare Schnellwahl und aktiviert ein passendes Design."
   },
   "newTab": {
     "message": "Neuer Tab"
@@ -78,7 +78,7 @@
     "message": "Ordner"
   },
   "remove": {
-    "message": "Löschen"
+    "message": "In den Papierkorb"
   },
   "cancel": {
     "message": "Abbrechen"
@@ -129,13 +129,13 @@
     "message": "Website"
   },
   "emptyOnly": {
-    "message": "Nur leere Ordner können gelöscht werden."
+    "message": "Nur leere Ordner können in den Papierkorb verschoben werden."
   },
   "deleteStart": {
     "message": "„"
   },
   "deleteEnd": {
-    "message": "“ auch aus den Firefox-Lesezeichen löschen?"
+    "message": "“ in den Papierkorb verschieben? Der Eintrag kann wiederhergestellt werden."
   },
   "enterName": {
     "message": "Namen eingeben."
@@ -330,7 +330,7 @@
     "message": "Kurzanleitung"
   },
   "intro": {
-    "message": "Öffne einen neuen Tab und verwandle deine Lesezeichen in eine bunte Tastatur."
+    "message": "Die Firefox-Startseite und neue Tabs zeigen dieselbe Schnellwahl. Wähle den Lesezeichenordner aus, der angezeigt werden soll."
   },
   "getStarted": {
     "message": "Neuen Tab öffnen"
@@ -415,5 +415,32 @@
   },
   "pixelTrail": {
     "message": "Pixelspur"
+  },
+  "trash": {
+    "message": "Papierkorb"
+  },
+  "pickHome": {
+    "message": "Lesezeichenordner auswählen"
+  },
+  "invalidFolder": {
+    "message": "Ordner nicht verfügbar oder reserviert."
+  },
+  "trashHelp": {
+    "message": "Einträge bleiben in Firefox, bis du sie dort löschst. Sie werden im ursprünglichen Ordner oder ersatzweise im Startordner wiederhergestellt."
+  },
+  "trashEmpty": {
+    "message": "Der Papierkorb ist leer."
+  },
+  "restoreItem": {
+    "message": "Wiederherstellen"
+  },
+  "undoTrash": {
+    "message": "Rückgängig"
+  },
+  "inTrash": {
+    "message": "Im Papierkorb."
+  },
+  "backIn": {
+    "message": "Wiederhergestellt in "
   }
 }

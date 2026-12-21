@@ -15,3 +15,6 @@ article h2,article p{margin:0}article p{margin-top:10px;font-size:13px}
 .shortcut:nth-child(2) kbd{background:#ffcb81}.shortcut:nth-child(3) kbd{background:#72e6ce}.shortcut:nth-child(4) kbd{background:#b4adff}
 .actions{margin:32px 0 18px}.actions>*{border-radius:6px;padding:12px 18px}
 footer{color:var(--muted);font-size:12px}footer a{color:var(--accent);text-decoration:underline}
+.chooseHome{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:24px 0;padding:16px;background:var(--bar);border-radius:8px}
+.chooseHome select{flex:1 1 240px;background:var(--field);max-width:100%}
+.chooseHome button:disabled{opacity:.55;cursor:default}

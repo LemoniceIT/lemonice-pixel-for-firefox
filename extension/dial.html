@@ -23,7 +23,8 @@
 <input id="filter" type="search" placeholder="__MSG_filterBookmarks__" aria-label="__MSG_filterBookmarks__">
 <select id="order" aria-label="__MSG_order__"><option value="manual">__MSG_manual__</option><option value="az">A → Z</option><option value="recent">__MSG_recent__</option></select>
 <button id="folder">__MSG_folderPlus__</button><button id="add" class="primary">__MSG_sitePlus__</button></div>
-<div id="folderTabs"></div><div id="grid"></div><footer class="row"><small id="summary" class="grow"></small><a href="PRIVACY.txt" target="_blank" rel="noopener">Privacy</a></footer></main>
+<div id="folderTabs"></div><div id="grid"></div><footer class="row"><small id="summary" class="grow"></small><button id="openBin">__MSG_trash__</button><a href="PRIVACY.txt" target="_blank" rel="noopener">Privacy</a></footer></main>
+<dialog id="binDialog"><header><h2 class="grow">__MSG_trash__</h2><button id="closeBin" aria-label="__MSG_close__">&times;</button></header><p>__MSG_trashHelp__</p><div id="binItems"></div><small id="binStatus" role="status"></small></dialog>
 <dialog id="edit"><form id="editor"><h2 id="heading"></h2>
 <label>__MSG_name__<input id="title" maxlength="160" required></label>
 <label id="link">__MSG_address__<input id="url" type="url" placeholder="https://"></label>
@@ -32,4 +33,4 @@
 <small id="error" role="alert"></small></form></dialog>
 
 <div id="note" role="status"></div>
-<script src="catalogs.js"></script><script src="i18n.js" data-pages="theme.js routes.js ui.js themes.js keycaps.js dial.js solid.js trail.js layout.js grid.js"></script></body></html>
+<script src="catalogs.js"></script><script src="i18n.js" data-pages="theme.js routes.js ui.js folders.js themes.js keycaps.js dial.js solid.js trail.js layout.js grid.js recovery.js"></script></body></html>

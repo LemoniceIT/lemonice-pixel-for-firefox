@@ -1,10 +1,14 @@
 # Lemonice Pixel for Firefox
 
-Lemonice Pixel is a Firefox extension that replaces the new tab page with a customizable, keycap-style bookmark dashboard and applies a matching browser theme.
+Lemonice Pixel is a Firefox extension that replaces the Firefox homepage and New Tab page with a customizable, keycap-style bookmark dashboard and applies a matching browser theme.
 
 **[Add Lemonice Pixel to Firefox](https://addons.mozilla.org/addon/lemonice-pixel/)** · Now available on Firefox Add-ons.
 
 ![Tokyo Night palette with Rainbow keycaps](screenshots/tokyo-night.webp)
+
+## Homepage and new tabs
+
+The Home button and new tabs open the same dashboard and share your chosen bookmark folder and layout. Firefox manages the homepage setting. If Firefox restores a previous session at startup, it can reopen those tabs instead. Lemonice Pixel leaves your default search engine unchanged.
 
 ## Features
 
@@ -37,9 +41,15 @@ To try the extension from source:
 1. Clone or download this repository and extract it if necessary.
 2. Open `about:debugging#/runtime/this-firefox` in Firefox desktop.
 3. Select **Load Temporary Add-on** and open `extension/manifest.json`.
-4. Open a new tab and select a bookmark folder in **Settings**.
+4. Choose a bookmark folder on the welcome page. You can change it later in **Settings**.
 
 Temporary add-ons are removed when Firefox restarts. Bookmark changes made through the extension affect your actual Firefox bookmarks and may be synchronized through Firefox Sync. Use a separate folder or test profile if needed.
+
+## Bookmark recovery
+
+Moving a bookmark or an empty folder to Trash keeps it in Firefox. Use **Undo** within 15 seconds or **Trash** at the bottom of New Tab at any time. Restore uses the original folder when available, otherwise the current home folder. Original locations are stored locally and do not sync across devices.
+
+The bookmark folder **Lemonice Pixel – Trash** and its descendants are excluded from the grid and folder picker. Only Firefox can permanently delete these bookmarks. They remain after uninstalling the extension.
 
 ## Keyboard shortcuts
 

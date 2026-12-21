@@ -1,6 +1,6 @@
 {
   "description": {
-    "message": "Nuova scheda con Speed Dial locale, undici temi per i tasti, palette per Firefox, gestore schede e launcher."
+    "message": "Sostituisce la pagina iniziale e le nuove schede di Firefox con uno Speed Dial personalizzabile e applica un tema coordinato."
   },
   "newTab": {
     "message": "Nuova scheda"
@@ -78,7 +78,7 @@
     "message": "Cartella"
   },
   "remove": {
-    "message": "Elimina"
+    "message": "Sposta nel cestino"
   },
   "cancel": {
     "message": "Annulla"
@@ -129,13 +129,13 @@
     "message": "sito"
   },
   "emptyOnly": {
-    "message": "Puoi eliminare solo una cartella vuota."
+    "message": "Puoi spostare nel cestino solo cartelle vuote."
   },
   "deleteStart": {
-    "message": "Eliminare «"
+    "message": "Spostare «"
   },
   "deleteEnd": {
-    "message": "» anche dai segnalibri di Firefox?"
+    "message": "» nel cestino? Potrai ripristinarlo in seguito."
   },
   "enterName": {
     "message": "Inserisci un nome."
@@ -330,7 +330,7 @@
     "message": "Guida rapida"
   },
   "intro": {
-    "message": "Apri una nuova scheda e trasforma i tuoi segnalibri in una tastiera a colori."
+    "message": "La pagina iniziale e le nuove schede di Firefox condividono lo stesso Speed Dial. Scegli la cartella dei segnalibri da mostrare."
   },
   "getStarted": {
     "message": "Apri la nuova scheda"
@@ -415,5 +415,32 @@
   },
   "pixelTrail": {
     "message": "Scia di pixel"
+  },
+  "trash": {
+    "message": "Cestino"
+  },
+  "pickHome": {
+    "message": "Scegli la cartella dei segnalibri"
+  },
+  "invalidFolder": {
+    "message": "Cartella non disponibile o riservata."
+  },
+  "trashHelp": {
+    "message": "Gli elementi rimangono nei segnalibri di Firefox finché non li elimini da lì. Il ripristino li riporta nella cartella originale o, se non disponibile, in quella iniziale."
+  },
+  "trashEmpty": {
+    "message": "Il cestino è vuoto."
+  },
+  "restoreItem": {
+    "message": "Ripristina"
+  },
+  "undoTrash": {
+    "message": "Annulla"
+  },
+  "inTrash": {
+    "message": "Spostato nel cestino."
+  },
+  "backIn": {
+    "message": "Ripristinato in "
   }
 }

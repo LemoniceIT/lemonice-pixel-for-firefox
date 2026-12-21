@@ -59,25 +59,12 @@ function displayVisibility(){
 async function loadFolders(){
  const roots=$('#roots');
  roots.disabled=true;
- try{
-  const [tree,base]=await Promise.all([browser.bookmarks.getTree(),browser.runtime.sendMessage({type:'root',create:false})]);
-  const options=[];
-  function append(node,path){
-   if(node.type!=='folder')return;
-   const names=path.concat(node.title||msg('folder'));
-   options.push(new Option(names.join(' / '),node.id));
-   for(const child of node.children||[])append(child,names);
-  }
-  for(const node of tree[0].children||[])append(node,[]);
-  if(!base)options.unshift(new Option(msg('defaultFolder'),''));
-  roots.replaceChildren(...options);
-  roots.value=base?.id||'';
- }finally{roots.disabled=false}
+ try{await folderChoices(roots)}finally{roots.disabled=false}
 }
 $('#roots').onchange=()=>run(async()=>{
  const rootId=$('#roots').value;
  if(!rootId)return;
- await browser.storage.local.set({rootId});
+ await saveHome(rootId);
  if(isDial)changeScope($('#includeFolders').checked);
 });
 for(const key of viewKeys){

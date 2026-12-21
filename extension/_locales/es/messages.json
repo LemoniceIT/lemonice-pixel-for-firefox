@@ -1,6 +1,6 @@
 {
   "description": {
-    "message": "Marcación rápida local para nuevas pestañas con once temas de teclas, paletas de Firefox, gestor de pestañas y lanzador de comandos."
+    "message": "Sustituye la página de inicio y las nuevas pestañas de Firefox por un Speed Dial personalizable y aplica un tema a juego."
   },
   "newTab": {
     "message": "Nueva pestaña"
@@ -78,7 +78,7 @@
     "message": "Carpeta"
   },
   "remove": {
-    "message": "Eliminar"
+    "message": "Mover a la papelera"
   },
   "cancel": {
     "message": "Cancelar"
@@ -129,13 +129,13 @@
     "message": "sitio"
   },
   "emptyOnly": {
-    "message": "Solo se pueden eliminar carpetas vacías."
+    "message": "Solo puedes mover carpetas vacías a la papelera."
   },
   "deleteStart": {
-    "message": "¿Eliminar «"
+    "message": "¿Mover «"
   },
   "deleteEnd": {
-    "message": "» también de los marcadores de Firefox?"
+    "message": "» a la papelera? Podrás restaurarlo más tarde."
   },
   "enterName": {
     "message": "Escribe un nombre."
@@ -330,7 +330,7 @@
     "message": "Guía rápida"
   },
   "intro": {
-    "message": "Abre una pestaña nueva y convierte tus marcadores en un teclado de colores."
+    "message": "La página de inicio y las nuevas pestañas de Firefox comparten el mismo Speed Dial. Elige la carpeta de marcadores que quieres ver."
   },
   "getStarted": {
     "message": "Abrir nueva pestaña"
@@ -415,5 +415,32 @@
   },
   "pixelTrail": {
     "message": "Estela de píxeles"
+  },
+  "trash": {
+    "message": "Papelera"
+  },
+  "pickHome": {
+    "message": "Elige la carpeta de marcadores"
+  },
+  "invalidFolder": {
+    "message": "Carpeta no disponible o reservada."
+  },
+  "trashHelp": {
+    "message": "Los elementos permanecen en Firefox hasta que los elimines allí. Se restauran en la carpeta original o, si no está disponible, en la carpeta inicial."
+  },
+  "trashEmpty": {
+    "message": "La papelera está vacía."
+  },
+  "restoreItem": {
+    "message": "Restaurar"
+  },
+  "undoTrash": {
+    "message": "Deshacer"
+  },
+  "inTrash": {
+    "message": "Movido a la papelera."
+  },
+  "backIn": {
+    "message": "Restaurado en "
   }
 }

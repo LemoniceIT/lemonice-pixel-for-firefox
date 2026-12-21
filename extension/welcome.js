@@ -12,3 +12,17 @@ async function shortcuts(){
 }
 window.addEventListener('focus',()=>run(shortcuts));
 run(shortcuts);
+const start=$('#start'),choice=$('#startFolder');
+run(async()=>{
+ await folderChoices(choice,true);
+ choice.disabled=false;
+ choice.onchange=()=>{start.disabled=choice.value==='choose'};
+ start.onclick=()=>run(async()=>{
+  start.disabled=true;
+  try{
+   const id=choice.value|| (await browser.runtime.sendMessage({type:'root',create:true})).id;
+   await saveHome(id);
+   location.replace('dial.html');
+  }finally{start.disabled=false}
+ });
+});

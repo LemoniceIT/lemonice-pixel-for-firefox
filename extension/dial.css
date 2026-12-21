@@ -120,3 +120,9 @@ footer a:hover{text-decoration:underline}
 .paletteStrip i{height:17px;border-radius:2px;border:1px solid #8885}
 #paletteSettings{width:100%;margin-top:14px;color:var(--accent)}
 @media(max-width:620px){:is(#prefs,#palettePicker){inset:0;margin:auto;max-height:90vh}}
+#binDialog{width:min(580px,94vw);max-height:85vh}
+#binItems .row{margin:0;padding:12px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#binItems small{display:block;color:var(--muted)}
+#binItems button{flex:none;color:var(--accent)}
+#binDialog p,#binStatus{font-size:13px;color:var(--muted)}
+#note button{margin-left:8px;padding:4px 10px}

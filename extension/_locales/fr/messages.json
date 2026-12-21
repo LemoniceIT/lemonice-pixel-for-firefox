@@ -1,6 +1,6 @@
 {
   "description": {
-    "message": "Nouvel onglet avec accès rapide local, onze thèmes de touches, palettes Firefox, gestionnaire d’onglets et lanceur de commandes."
+    "message": "Remplace la page d’accueil et les nouveaux onglets de Firefox par un Speed Dial personnalisable et applique un thème assorti."
   },
   "newTab": {
     "message": "Nouvel onglet"
@@ -78,7 +78,7 @@
     "message": "Dossier"
   },
   "remove": {
-    "message": "Supprimer"
+    "message": "Mettre à la corbeille"
   },
   "cancel": {
     "message": "Annuler"
@@ -129,13 +129,13 @@
     "message": "un site"
   },
   "emptyOnly": {
-    "message": "Seuls les dossiers vides peuvent être supprimés."
+    "message": "Seuls les dossiers vides peuvent être mis à la corbeille."
   },
   "deleteStart": {
-    "message": "Supprimer « "
+    "message": "Mettre « "
   },
   "deleteEnd": {
-    "message": " » également des marque-pages de Firefox ?"
+    "message": " » à la corbeille ? Vous pourrez restaurer cet élément."
   },
   "enterName": {
     "message": "Saisissez un nom."
@@ -330,7 +330,7 @@
     "message": "Guide rapide"
   },
   "intro": {
-    "message": "Ouvrez un nouvel onglet et transformez vos marque-pages en clavier coloré."
+    "message": "La page d’accueil et les nouveaux onglets de Firefox partagent le même Speed Dial. Choisissez le dossier de marque-pages à afficher."
   },
   "getStarted": {
     "message": "Ouvrir un nouvel onglet"
@@ -415,5 +415,32 @@
   },
   "pixelTrail": {
     "message": "Traînée de pixels"
+  },
+  "trash": {
+    "message": "Corbeille"
+  },
+  "pickHome": {
+    "message": "Choisissez le dossier de marque-pages"
+  },
+  "invalidFolder": {
+    "message": "Dossier indisponible ou réservé."
+  },
+  "trashHelp": {
+    "message": "Les éléments restent dans Firefox tant que vous ne les y supprimez pas. Ils sont restaurés dans leur dossier d’origine ou, à défaut, dans le dossier d’accueil."
+  },
+  "trashEmpty": {
+    "message": "La corbeille est vide."
+  },
+  "restoreItem": {
+    "message": "Restaurer"
+  },
+  "undoTrash": {
+    "message": "Annuler"
+  },
+  "inTrash": {
+    "message": "Élément mis à la corbeille."
+  },
+  "backIn": {
+    "message": "Restauré dans "
   }
 }

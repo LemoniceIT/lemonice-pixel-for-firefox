@@ -1,6 +1,6 @@
 {
   "description": {
-    "message": "A local New Tab speed dial with eleven keycap themes, Firefox color palettes, a tab manager and a command launcher."
+    "message": "Replaces your Firefox homepage and New Tab page with a customizable Speed Dial and applies a matching browser theme."
   },
   "newTab": {
     "message": "New Tab"
@@ -78,7 +78,7 @@
     "message": "Folder"
   },
   "remove": {
-    "message": "Delete"
+    "message": "Move to Trash"
   },
   "cancel": {
     "message": "Cancel"
@@ -129,13 +129,13 @@
     "message": "site"
   },
   "emptyOnly": {
-    "message": "Only empty folders can be deleted."
+    "message": "Only empty folders can go to Trash."
   },
   "deleteStart": {
-    "message": "Delete “"
+    "message": "Move “"
   },
   "deleteEnd": {
-    "message": "” from Firefox bookmarks too?"
+    "message": "” to Trash? You can restore it later."
   },
   "enterName": {
     "message": "Enter a name."
@@ -330,7 +330,7 @@
     "message": "Quick start"
   },
   "intro": {
-    "message": "Open a new tab and turn your bookmarks into a colorful keyboard."
+    "message": "Your Firefox homepage and new tabs now share a Speed Dial. Choose the bookmark folder to display."
   },
   "getStarted": {
     "message": "Open New Tab"
@@ -415,5 +415,32 @@
   },
   "pixelTrail": {
     "message": "Pixel trail"
+  },
+  "trash": {
+    "message": "Trash"
+  },
+  "pickHome": {
+    "message": "Choose your bookmark folder"
+  },
+  "invalidFolder": {
+    "message": "This folder is unavailable or reserved."
+  },
+  "trashHelp": {
+    "message": "Items stay in Firefox bookmarks until you remove them there. Restore returns them to the original folder, or your home folder if it is unavailable."
+  },
+  "trashEmpty": {
+    "message": "Trash is empty."
+  },
+  "restoreItem": {
+    "message": "Restore"
+  },
+  "undoTrash": {
+    "message": "Undo"
+  },
+  "inTrash": {
+    "message": "Moved to Trash."
+  },
+  "backIn": {
+    "message": "Restored to "
   }
 }

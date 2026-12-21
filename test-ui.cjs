@@ -22,7 +22,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{pat
  window.browser={i18n:{getMessage:k=>messages[k]?.message||'',getUILanguage:()=>"it"},
  storage:{local:{get:async k=>Array.isArray(k)?Object.fromEntries(k.map(i=>[i,db[i]])):{[k]:db[k]},set:async obj=>Object.assign(db,obj),remove:noop},onChanged:event},
  permissions:api({contains:async()=>false}),runtime:{sendMessage:async()=>db.rootId==="2"?folder.children.find(n=>n.id==="2"):folder,openOptionsPage:noop},
- bookmarks:api({getTree:async()=>[{children:[folder]}],getChildren:async id=>id==="1"?folder.children:[],getSubTree:async id=>[id==="1"?folder:folder.children.find(n=>n.id===id)],create:async x=>{const n={...x,id:String(id++),type:x.url?'bookmark':'folder',children:[]};folder.children.push(n);return n}}),
+ bookmarks:api({get:async id=>[folder,...folder.children].filter(n=>n.id===id),getTree:async()=>[{children:[folder]}],getChildren:async id=>id==="1"?folder.children:[],getSubTree:async id=>[id==="1"?folder:folder.children.find(n=>n.id===id)],create:async x=>{const n={...x,id:String(id++),type:x.url?'bookmark':'folder',children:[]};folder.children.push(n);return n}}),
  tabs:api({query:async()=>tabs}),commands:{getAll:async()=>structuredClone(commands),update:async({name,shortcut})=>{if(shortcut==='BAD')throw Error('invalid');commands.find(x=>x.name===name).shortcut=shortcut}},theme:{update:noop}};
  },{language,messages,commands});
  const visit=async file=>{await p.goto(pathToFileURL('extension/'+file+'.html').href);await p.waitForTimeout(200);assert.equal(await p.locator('html').getAttribute('lang'),language);
@@ -152,7 +152,41 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{pat
  assert.equal(errors.length,2);
  assert.ok(errors.shift().startsWith('Error: '+messages.invalid.message));
  assert.ok(errors.shift().startsWith('Error: '+messages.rollback.message));
- await visit('welcome');assert.equal(await p.locator('.shortcut').count(),4);assert.equal(await p.locator('h1').textContent(),messages.welcome.message);
+ await visit('dial');
+ await p.evaluate(()=>{
+  const orig=browser.runtime.sendMessage;
+  const bin=[];
+  browser.runtime.sendMessage=async m=>{
+   const folder=await orig(m);
+   if(m.type==='trashList')return bin;
+   if(m.type==='trashMove'){bin.push(...folder.children.splice(folder.children.findIndex(x=>x.id===m.id),1));return true}
+   if(m.type==='trashRestore'){folder.children.unshift(bin.pop());return folder.title}
+   return folder;
+  };
+ });
+ await p.locator('.more').first().click();
+ p.removeAllListeners('dialog');p.once('dialog',d=>d.dismiss());await p.click('#remove');
+ assert.equal(await p.locator('.tile').count(),5);
+ p.once('dialog',d=>d.accept());await p.click('#remove');
+ await p.waitForSelector('#note button');await p.click('#note button');
+ await p.waitForFunction(()=>document.querySelectorAll('.tile').length===5);
+ await p.locator('.more').first().click();p.once('dialog',d=>d.accept());await p.click('#remove');
+ await p.click('#openBin');await p.click('#binItems button');await p.waitForSelector('#binItems p');
+ await p.click('#closeBin');
+ await visit('welcome');
+ assert.ok(await p.isDisabled('#start'));
+ await p.selectOption('#startFolder','2');assert.ok(await p.isEnabled('#start'));
+ await p.evaluate(async()=>{
+  const [tree]=await browser.bookmarks.getTree();
+  tree.children[0].children.push({type:'folder',title:trashName,id:'99',children:[{id:'98',type:'folder',title:'Hidden'}]});
+  await folderChoices(document.querySelector('#startFolder'),true);
+ });
+ assert.equal(await p.locator('#startFolder option[value="99"],#startFolder option[value="98"]').count(),0);
+ assert.equal(await p.locator('.shortcut').count(),4);assert.equal(await p.locator('h1').textContent(),messages.welcome.message);
+ await p.selectOption('#startFolder','2');
+ await p.evaluate(()=>{browser.storage.local.set=async obj=>sessionStorage.setItem('testRoot',obj.rootId)});
+ await p.click('#start');await p.waitForURL('**/dial.html');
+ assert.equal(await p.evaluate(()=>sessionStorage.getItem('testRoot')),'2');
  await visit('launcher');await p.fill('#cmd','gruvbox');await p.keyboard.press('Enter');await p.waitForTimeout(100);
  assert.ok((await p.locator('#results').innerText()).includes(messages.palette.message+' ✓'));
  await visit('sidebar');await p.waitForSelector('.tab');await p.fill('#filter','zzz');await p.waitForTimeout(110);assert.equal(await p.locator('.tab').count(),0);
